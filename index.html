@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sekou Sangare · Power & Energy Engineering Portfolio</title>
+<title>Sekou Sangare · Power &amp; Energy Engineering Portfolio</title>
 <meta name="description" content="Electrical engineering student focused on power and energy systems: off-grid solar PV and battery design to NEC 2023, AC/DC circuit labs and digital hardware, with measured results.">
 <meta property="og:title" content="Sekou Sangare · Engineering Portfolio">
 <meta property="og:description" content="Off-grid solar PV and battery design to NEC 2023, AC/DC circuit labs and digital logic builds, with measured results, plots, bench photos and videos.">
@@ -11,7 +10,7 @@
 <meta property="og:url" content="https://sekou-sangare-ee.github.io/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
 <style>
 /* VOICE confident, exact, a power engineer's portfolio
    IDEA the site is a live power system: current flows, breakers switch on
@@ -49,7 +48,11 @@ img{max-width:100%;display:block}
 .bar nav a:hover,.bar nav a.act{color:var(--ink);background:rgba(76,201,255,.12)}
 .bar .btn{padding:8px 16px;font-size:14px;flex:none}
 .meter{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--dc),var(--ac));box-shadow:0 0 10px var(--ac)}
-@media(max-width:860px){.bar nav{display:none}.bar .btn{margin-left:auto}}
+.lang{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lang button{border:0;background:none;color:var(--mut);font:700 12px "JetBrains Mono",monospace;padding:5px 10px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--ac);color:#04121c}
+@media(max-width:1060px){.bar nav{display:none}.lang{margin-left:auto}}
+@media(max-width:480px){.bar .wrap{gap:10px}.logo{font-size:15px;gap:8px}.bar .btn{padding:8px 12px}.lang button{padding:5px 8px}}
 
 /* hero */
 .hero{padding:clamp(40px,7vw,90px) 0 40px}
@@ -212,117 +215,118 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
 <header class="bar"><div class="wrap">
   <a class="logo" href="#top"><i>SS</i>Sekou Sangare</a>
   <nav id="nav">
-    <a href="#about">About</a><a href="#solar">Solar PV</a><a href="#ac">AC circuits</a><a href="#dc">DC &amp; op-amps</a><a href="#hex">Hex decoder</a><a href="#digital">Digital</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+    <a href="#about" data-fr="À propos">About</a><a href="#solar" data-fr="Solaire">Solar PV</a><a href="#ac" data-fr="CA">AC circuits</a><a href="#dc" data-fr="CC">DC &amp; op-amps</a><a href="#hex" data-fr="Hexa">Hex decoder</a><a href="#digital" data-fr="Numérique">Digital</a><a href="#experience" data-fr="Expérience">Experience</a><a href="#skills" data-fr="Compétences">Skills</a>
   </nav>
-  <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download>↓ Résumé</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" class="on">EN</button><button type="button" data-l="fr">FR</button></div>
+  <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download="" data-fr="↓ CV">↓ Résumé</a>
   <div class="meter" id="meter"></div>
 </div></header>
 
 <main id="top">
 <div class="hero"><div class="wrap">
-  <div class="eyebrow">Power &amp; energy systems · Electrical engineering</div>
+  <div class="eyebrow" data-fr="Systèmes électriques &amp;amp; énergie · Génie électrique">Power &amp; energy systems · Electrical engineering</div>
   <h1>Sekou <span>Sangare</span></h1>
-  <p class="tag">I design, build and measure electrical systems, from a code-compliant off-grid solar install to bench-tested circuits, and I trace every unexpected reading back to its cause.</p>
+  <p class="tag" data-fr="Je conçois, réalise et mesure des systèmes électriques, d'une installation solaire autonome conforme au code électrique jusqu'aux circuits testés sur banc, et je remonte chaque mesure inattendue jusqu'à sa cause.">I design, build and measure electrical systems, from a code-compliant off-grid solar install to bench-tested circuits, and I trace every unexpected reading back to its cause.</p>
   <div class="cta">
-    <a class="btn pri" href="#projects">View projects →</a>
-    <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download>↓ Download résumé</a>
+    <a class="btn pri" href="#projects" data-fr="Voir les projets →">View projects →</a>
+    <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download="" data-fr="↓ Télécharger le CV (anglais)">↓ Download résumé</a>
     <a class="btn" href="https://www.linkedin.com/in/sekou-sangare-ee" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 
   <div class="sys reveal" id="sys">
     <div class="sys-h">
-      <span class="live">● LIVE MODEL</span>
-      <span><b>Off-grid PV + battery system</b> · my design for a greenhouse heater, sized to NEC 2023</span>
+      <span class="live" data-fr="● MODÈLE EN DIRECT">● LIVE MODEL</span>
+      <span data-fr="&lt;b&gt;Système PV + batterie hors réseau&lt;/b&gt; · ma conception pour le chauffage d'une serre, dimensionnée selon le NEC 2023"><b>Off-grid PV + battery system</b> · my design for a greenhouse heater, sized to NEC 2023</span>
       <div class="tog" role="group" aria-label="Time of day">
-        <button type="button" id="tDay" class="on">DAY</button><button type="button" id="tNight">NIGHT</button>
+        <button type="button" id="tDay" class="on" data-fr="JOUR">DAY</button><button type="button" id="tNight" data-fr="NUIT">NIGHT</button>
       </div>
     </div>
     <div class="svgw"><svg viewBox="0 0 1000 380" role="img" aria-label="Animated block diagram: PV array to DC disconnect to inverter/charger, battery below the inverter, AC panel to the heater load. In day mode the array charges the battery; at night the battery feeds the load.">
       <defs>
-        <radialGradient id="sg"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient>
+        <radialGradient id="sg"><stop offset="0" stop-color="#ffd27a"></stop><stop offset="1" stop-color="#ffb547" stop-opacity="0"></stop></radialGradient>
       </defs>
       <!-- sun / moon -->
-      <g id="sun"><circle cx="70" cy="44" r="34" fill="url(#sg)"/><circle cx="70" cy="44" r="13" fill="#ffc861"/></g>
-      <g id="moon"><circle cx="70" cy="44" r="13" fill="#c9d2ff"/><circle cx="76" cy="39" r="11" fill="#0d1426"/></g>
+      <g id="sun"><circle cx="70" cy="44" r="34" fill="url(#sg)"></circle><circle cx="70" cy="44" r="13" fill="#ffc861"></circle></g>
+      <g id="moon"><circle cx="70" cy="44" r="13" fill="#c9d2ff"></circle><circle cx="76" cy="39" r="11" fill="#0d1426"></circle></g>
       <!-- PV array -->
-      <g class="pvglow"><rect x="34" y="78" width="214" height="94" rx="8" fill="#ffb547" opacity=".08"/></g>
+      <g class="pvglow"><rect x="34" y="78" width="214" height="94" rx="8" fill="#ffb547" opacity=".08"></rect></g>
       <g>
-        <rect class="cell" x="42" y="86" width="44" height="78" rx="3"/><rect class="cell" x="94" y="86" width="44" height="78" rx="3"/><rect class="cell" x="146" y="86" width="44" height="78" rx="3"/><rect class="cell" x="198" y="86" width="44" height="78" rx="3"/>
-        <path d="M42 112h200M42 138h200M64 86v78M116 86v78M168 86v78M220 86v78" stroke="#3d6aa8" stroke-width=".6" opacity=".6"/>
+        <rect class="cell" x="42" y="86" width="44" height="78" rx="3"></rect><rect class="cell" x="94" y="86" width="44" height="78" rx="3"></rect><rect class="cell" x="146" y="86" width="44" height="78" rx="3"></rect><rect class="cell" x="198" y="86" width="44" height="78" rx="3"></rect>
+        <path d="M42 112h200M42 138h200M64 86v78M116 86v78M168 86v78M220 86v78" stroke="#3d6aa8" stroke-width=".6" opacity=".6"></path>
       </g>
-      <text class="lbl" x="42" y="196">PV ARRAY</text>
-      <text class="sub" x="42" y="214">4 × 440 W · one string</text>
+      <text class="lbl" x="42" y="196" data-fr="CHAMP PV">PV ARRAY</text>
+      <text class="sub" x="42" y="214" data-fr="4 × 440 W · une chaîne">4 × 440 W · one string</text>
       <text class="sub" x="42" y="230" id="pvV">128 V · 14 A</text>
       <!-- wires base -->
-      <path class="w base" d="M248 125H318"/><path class="w base" d="M378 125H458"/><path class="w base" d="M548 170V262"/><path class="w base" d="M638 125H712"/><path class="w base" d="M790 125H858"/>
+      <path class="w base" d="M248 125H318"></path><path class="w base" d="M378 125H458"></path><path class="w base" d="M548 170V262"></path><path class="w base" d="M638 125H712"></path><path class="w base" d="M790 125H858"></path>
       <!-- flows -->
-      <path class="f dc pvf" d="M248 125H318"/><path class="f dc pvf" d="M378 125H458"/>
-      <path class="f dc batf" d="M548 170V262"/>
-      <path class="f ac" d="M638 125H712"/><path class="f ac" d="M790 125H858"/>
+      <path class="f dc pvf" d="M248 125H318"></path><path class="f dc pvf" d="M378 125H458"></path>
+      <path class="f dc batf" d="M548 170V262"></path>
+      <path class="f ac" d="M638 125H712"></path><path class="f ac" d="M790 125H858"></path>
       <!-- DC disconnect -->
-      <rect class="box" x="318" y="98" width="60" height="54" rx="8"/>
-      <path d="M332 132l20-14M352 118v0M330 132h4M352 132h14" stroke="#ffb547" stroke-width="2.2" stroke-linecap="round"/>
-      <circle cx="334" cy="132" r="3" fill="#ffb547"/><circle cx="364" cy="132" r="3" fill="#ffb547"/>
-      <text class="lbl" x="348" y="80" text-anchor="middle">DC DISC.</text>
+      <rect class="box" x="318" y="98" width="60" height="54" rx="8"></rect>
+      <path d="M332 132l20-14M352 118v0M330 132h4M352 132h14" stroke="#ffb547" stroke-width="2.2" stroke-linecap="round"></path>
+      <circle cx="334" cy="132" r="3" fill="#ffb547"></circle><circle cx="364" cy="132" r="3" fill="#ffb547"></circle>
+      <text class="lbl" x="348" y="80" text-anchor="middle" data-fr="SECT. CC">DC DISC.</text>
       <!-- inverter -->
-      <rect class="box" x="458" y="80" width="180" height="90" rx="12"/>
-      <text class="lbl" x="548" y="108" text-anchor="middle">INVERTER / CHARGER</text>
-      <text class="sub" x="548" y="126" text-anchor="middle">3.6 kW · MPPT 90–260 V</text>
-      <path d="M500 150h28" stroke="#ffb547" stroke-width="2.5" stroke-linecap="round"/><path d="M500 156h28" stroke="#ffb547" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"/>
-      <path d="M568 152c6-14 12-14 18 0s12 14 18 0" fill="none" stroke="#4cc9ff" stroke-width="2.5" stroke-linecap="round"/>
+      <rect class="box" x="458" y="80" width="180" height="90" rx="12"></rect>
+      <text class="lbl" x="548" y="108" text-anchor="middle" data-fr="ONDULEUR / CHARGEUR">INVERTER / CHARGER</text>
+      <text class="sub" x="548" y="126" text-anchor="middle" data-fr="3,6 kW · MPPT 90–260 V">3.6 kW · MPPT 90–260 V</text>
+      <path d="M500 150h28" stroke="#ffb547" stroke-width="2.5" stroke-linecap="round"></path><path d="M500 156h28" stroke="#ffb547" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"></path>
+      <path d="M568 152c6-14 12-14 18 0s12 14 18 0" fill="none" stroke="#4cc9ff" stroke-width="2.5" stroke-linecap="round"></path>
       <!-- battery -->
-      <rect class="box" x="478" y="262" width="140" height="70" rx="10"/>
-      <rect x="618" y="284" width="8" height="26" rx="2" fill="#2a3a5c"/>
-      <rect x="490" y="276" width="116" height="16" rx="4" fill="#0a101d" stroke="#2a3a5c"/>
-      <rect id="socBar" x="492" y="278" width="80" height="12" rx="3" fill="#3ee08f"/>
-      <text class="sub" x="548" y="320" text-anchor="middle">LiFePO₄ 6.14 kWh</text>
-      <text class="lbl" x="660" y="292">BATTERY</text>
+      <rect class="box" x="478" y="262" width="140" height="70" rx="10"></rect>
+      <rect x="618" y="284" width="8" height="26" rx="2" fill="#2a3a5c"></rect>
+      <rect x="490" y="276" width="116" height="16" rx="4" fill="#0a101d" stroke="#2a3a5c"></rect>
+      <rect id="socBar" x="492" y="278" width="80" height="12" rx="3" fill="#3ee08f"></rect>
+      <text class="sub" x="548" y="320" text-anchor="middle" data-fr="LiFePO₄ 6,14 kWh">LiFePO₄ 6.14 kWh</text>
+      <text class="lbl" x="660" y="292" data-fr="BATTERIE">BATTERY</text>
       <text class="val" x="660" y="312" fill="#3ee08f" id="batTxt">CHARGING</text>
       <!-- AC panel -->
-      <rect class="box" x="712" y="98" width="78" height="54" rx="8"/>
-      <text class="lbl" x="751" y="80" text-anchor="middle">AC PANEL</text>
-      <rect x="728" y="110" width="14" height="30" rx="3" fill="#0a101d" stroke="#2a3a5c"/><rect x="731" y="113" width="8" height="11" rx="2" fill="#4cc9ff"/>
-      <rect x="760" y="110" width="14" height="30" rx="3" fill="#0a101d" stroke="#2a3a5c"/><rect x="763" y="113" width="8" height="11" rx="2" fill="#4cc9ff"/>
+      <rect class="box" x="712" y="98" width="78" height="54" rx="8"></rect>
+      <text class="lbl" x="751" y="80" text-anchor="middle" data-fr="TABLEAU CA">AC PANEL</text>
+      <rect x="728" y="110" width="14" height="30" rx="3" fill="#0a101d" stroke="#2a3a5c"></rect><rect x="731" y="113" width="8" height="11" rx="2" fill="#4cc9ff"></rect>
+      <rect x="760" y="110" width="14" height="30" rx="3" fill="#0a101d" stroke="#2a3a5c"></rect><rect x="763" y="113" width="8" height="11" rx="2" fill="#4cc9ff"></rect>
       <!-- load -->
-      <rect class="box" x="858" y="70" width="104" height="110" rx="12"/>
-      <circle cx="910" cy="112" r="26" fill="#0a101d" stroke="#2a3a5c"/>
-      <g id="fan" fill="#4cc9ff" opacity=".9"><path d="M910 112c-2-14 2-20 8-20s6 10-8 20z"/><path d="M910 112c14-2 20 2 20 8s-10 6-20-8z"/><path d="M910 112c2 14-2 20-8 20s-6-10 8-20z"/><path d="M910 112c-14 2-20-2-20-8s10-6 20 8z"/></g>
-      <circle cx="910" cy="112" r="4" fill="#e8eef8"/>
-      <text class="lbl" x="910" y="160" text-anchor="middle">HEATER</text>
-      <text class="sub" x="910" y="200" text-anchor="middle">822 W · 6 h / night</text>
+      <rect class="box" x="858" y="70" width="104" height="110" rx="12"></rect>
+      <circle cx="910" cy="112" r="26" fill="#0a101d" stroke="#2a3a5c"></circle>
+      <g id="fan" fill="#4cc9ff" opacity=".9"><path d="M910 112c-2-14 2-20 8-20s6 10-8 20z"></path><path d="M910 112c14-2 20 2 20 8s-10 6-20-8z"></path><path d="M910 112c2 14-2 20-8 20s-6-10 8-20z"></path><path d="M910 112c-14 2-20-2-20-8s10-6 20 8z"></path></g>
+      <circle cx="910" cy="112" r="4" fill="#e8eef8"></circle>
+      <text class="lbl" x="910" y="160" text-anchor="middle" data-fr="CHAUFFAGE">HEATER</text>
+      <text class="sub" x="910" y="200" text-anchor="middle" data-fr="822 W · 6 h / nuit">822 W · 6 h / night</text>
       <!-- grounding -->
-      <path class="gw" d="M348 152V356M548 332V356M751 152V356M910 210V356M348 356H910"/>
-      <path d="M612 356h24M616 362h16M620 368h8" stroke="#3ee08f" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-      <text class="sub" x="644" y="372" fill="#3ee08f" opacity=".8">GROUNDING &amp; BONDING · NEC 250</text>
+      <path class="gw" d="M348 152V356M548 332V356M751 152V356M910 210V356M348 356H910"></path>
+      <path d="M612 356h24M616 362h16M620 368h8" stroke="#3ee08f" stroke-width="2" stroke-linecap="round" opacity=".7"></path>
+      <text class="sub" x="644" y="372" fill="#3ee08f" opacity=".8" data-fr="MISE À LA TERRE &amp;amp; LIAISONS · NEC 250">GROUNDING &amp; BONDING · NEC 250</text>
       <!-- labels on wires -->
-      <text class="sub" x="283" y="114" text-anchor="middle" fill="#ffb547">DC</text>
-      <text class="sub" x="675" y="114" text-anchor="middle" fill="#4cc9ff">AC</text>
+      <text class="sub" x="283" y="114" text-anchor="middle" fill="#ffb547" data-fr="CC">DC</text>
+      <text class="sub" x="675" y="114" text-anchor="middle" fill="#4cc9ff" data-fr="CA">AC</text>
     </svg></div>
     <div class="sys-f">
-      <div><small>PV output</small><b id="kPv" style="color:var(--dc)">1.76 kW</b></div>
-      <div><small>Battery SOC</small><b id="kSoc" style="color:var(--ok)">68%</b></div>
-      <div><small>Load</small><b style="color:var(--ac)">822 W</b></div>
-      <div><small>Budget used</small><b>$3,898</b></div>
+      <div><small data-fr="Production PV">PV output</small><b id="kPv" style="color:var(--dc)" data-fr="1,76 kW">1.76 kW</b></div>
+      <div><small data-fr="Charge batterie">Battery SOC</small><b id="kSoc" style="color:var(--ok)">68%</b></div>
+      <div><small data-fr="Consommation">Load</small><b style="color:var(--ac)">822 W</b></div>
+      <div><small data-fr="Budget utilisé">Budget used</small><b data-fr="3 898 $">$3,898</b></div>
     </div>
   </div>
 </div></div>
 
 <section id="about"><div class="wrap">
-  <div class="sh reveal"><span class="no">00 · ABOUT</span><span class="ln"></span></div>
+  <div class="sh reveal"><span class="no" data-fr="00 · À PROPOS">00 · ABOUT</span><span class="ln"></span></div>
   <div class="about">
     <div class="reveal">
-      <h2 class="big">Power is where I want to work.</h2>
-      <p>I'm an electrical engineering student in Houston focused on <strong>power and energy systems</strong>: solar PV, battery storage and the code that keeps them safe. I'm finishing my A.S. at Houston City College in December 2026 and transferring into a B.S. in Electrical Engineering in 2027.</p>
-      <p>On the bench, I don't round discrepancies away. When readings came out low, I found the 50&nbsp;Ω source resistance or the ammeter's burden and proved it with numbers. Outside class, I manage a valet team of 10 to 15 people, so I'm used to making calls under pressure.</p>
+      <h2 class="big" data-fr="Mon domaine : l'énergie électrique.">Power is where I want to work.</h2>
+      <p data-fr="Je suis étudiant en génie électrique à Houston, spécialisé dans les &lt;strong&gt;systèmes électriques et l'énergie&lt;/strong&gt; : le solaire photovoltaïque, le stockage par batterie et les normes qui les rendent sûrs. Je termine mon A.S. (diplôme universitaire en deux ans) au Houston City College en décembre 2026, avant d'intégrer un B.S. (licence) en génie électrique en 2027.">I'm an electrical engineering student in Houston focused on <strong>power and energy systems</strong>: solar PV, battery storage and the code that keeps them safe. I'm finishing my A.S. at Houston City College in December 2026 and transferring into a B.S. in Electrical Engineering in 2027.</p>
+      <p data-fr="Au labo, je n'arrondis pas les écarts. Quand des mesures sortaient trop basses, j'ai trouvé la résistance de source de 50&amp;nbsp;Ω ou la résistance interne de l'ampèremètre, et je l'ai prouvé chiffres à l'appui. En dehors des cours, je dirige une équipe de voituriers de 10 à 15 personnes : j'ai l'habitude de décider sous pression.">On the bench, I don't round discrepancies away. When readings came out low, I found the 50&nbsp;Ω source resistance or the ammeter's burden and proved it with numbers. Outside class, I manage a valet team of 10 to 15 people, so I'm used to making calls under pressure.</p>
     </div>
     <div class="spec reveal">
-      <div class="hd">SPEC SHEET</div>
+      <div class="hd" data-fr="FICHE TECHNIQUE">SPEC SHEET</div>
       <dl>
-        <dt>Focus</dt><dd>Power &amp; energy systems</dd>
-        <dt>Now</dt><dd>A.S., Houston City College · Dec 2026</dd>
-        <dt>Next</dt><dd>B.S. Electrical Engineering · 2027</dd>
-        <dt>Based</dt><dd>Houston, TX</dd>
-        <dt>Speaks</dt><dd>English · French (native)</dd>
+        <dt data-fr="Domaine">Focus</dt><dd data-fr="Systèmes électriques &amp;amp; énergie">Power &amp; energy systems</dd>
+        <dt data-fr="Actuellement">Now</dt><dd data-fr="A.S., Houston City College · déc. 2026">A.S., Houston City College · Dec 2026</dd>
+        <dt data-fr="Ensuite">Next</dt><dd data-fr="B.S. Génie électrique · 2027">B.S. Electrical Engineering · 2027</dd>
+        <dt data-fr="Ville">Based</dt><dd>Houston, TX</dd>
+        <dt data-fr="Langues">Speaks</dt><dd data-fr="Anglais · Français (langue maternelle)">English · French (native)</dd>
         <dt>Contact</dt><dd><a href="mailto:ssangare069@gmail.com">ssangare069@gmail.com</a></dd>
       </dl>
     </div>
@@ -330,134 +334,134 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
 </div></section>
 
 <section id="projects" style="padding-top:0"><div class="wrap">
-  <div class="sh reveal"><span class="no">PROJECTS · PANEL SCHEDULE</span><span class="ln"></span></div>
-  <h2 class="big reveal">Five circuits. All measured.</h2>
+  <div class="sh reveal"><span class="no" data-fr="PROJETS · TABLEAU DES CIRCUITS">PROJECTS · PANEL SCHEDULE</span><span class="ln"></span></div>
+  <h2 class="big reveal" data-fr="Cinq circuits. Tous mesurés.">Five circuits. All measured.</h2>
   <div class="panel">
-    <a class="brk dc-c reveal" href="#solar"><div class="top"><span class="ck">CKT 01</span><span class="led"></span><span class="sw"></span></div><h3>Off-grid solar PV &amp; battery</h3><div class="m">1.76 kW<small>sized to NEC 2023, under budget</small></div></a>
-    <a class="brk ac-c reveal" href="#ac"><div class="top"><span class="ck">CKT 02</span><span class="led"></span><span class="sw"></span></div><h3>AC circuits &amp; power transfer</h3><div class="m">0.32%<small>phasor sum vs. source</small></div></a>
-    <a class="brk dc-c reveal" href="#dc"><div class="top"><span class="ck">CKT 03</span><span class="led"></span><span class="sw"></span></div><h3>Thevenin/Norton &amp; op-amps</h3><div class="m">&lt; 0.3%<small>bench vs. hand analysis</small></div></a>
-    <a class="brk ac-c reveal" href="#hex"><div class="top"><span class="ck">CKT 04</span><span class="led"></span><span class="sw"></span></div><h3>Hex seven-segment decoder</h3><div class="m">78 → 35<small>AND gates after K-maps</small></div></a>
-    <a class="brk ac-c reveal" href="#digital"><div class="top"><span class="ck">CKT 05</span><span class="led"></span><span class="sw"></span></div><h3>Digital hardware on TTL</h3><div class="m">00–99<small>counter, shift register, adder</small></div></a>
+    <a class="brk dc-c reveal" href="#solar"><div class="top"><span class="ck">CKT 01</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Solaire PV &amp;amp; batterie hors réseau">Off-grid solar PV &amp; battery</h3><div class="m" data-fr="1,76 kW&lt;small&gt;dimensionné selon le NEC 2023, sous budget&lt;/small&gt;">1.76 kW<small>sized to NEC 2023, under budget</small></div></a>
+    <a class="brk ac-c reveal" href="#ac"><div class="top"><span class="ck">CKT 02</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Circuits CA &amp;amp; transfert de puissance">AC circuits &amp; power transfer</h3><div class="m" data-fr="0,32 %&lt;small&gt;somme des phaseurs vs source&lt;/small&gt;">0.32%<small>phasor sum vs. source</small></div></a>
+    <a class="brk dc-c reveal" href="#dc"><div class="top"><span class="ck">CKT 03</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Thévenin/Norton &amp;amp; ampli-op">Thevenin/Norton &amp; op-amps</h3><div class="m" data-fr="&amp;lt; 0,3 %&lt;small&gt;banc vs calcul à la main&lt;/small&gt;">&lt; 0.3%<small>bench vs. hand analysis</small></div></a>
+    <a class="brk ac-c reveal" href="#hex"><div class="top"><span class="ck">CKT 04</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Décodeur hexadécimal 7 segments">Hex seven-segment decoder</h3><div class="m" data-fr="78 → 35&lt;small&gt;portes ET après tableaux de Karnaugh&lt;/small&gt;">78 → 35<small>AND gates after K-maps</small></div></a>
+    <a class="brk ac-c reveal" href="#digital"><div class="top"><span class="ck">CKT 05</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Électronique numérique TTL">Digital hardware on TTL</h3><div class="m" data-fr="00–99&lt;small&gt;compteur, registre à décalage, additionneur&lt;/small&gt;">00–99<small>counter, shift register, adder</small></div></a>
   </div>
 </div></section>
 
 <section class="proj dc-c" id="solar"><div class="wrap">
   <div class="sh reveal"><span class="no">CKT 01</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2>Off-grid solar PV and battery system for a campus greenhouse</h2><span class="when">SEP – DEC 2026</span></div>
-  <div class="chips reveal"><span>Power design</span><span>NEC 2023</span><span>Python</span></div>
-  <p class="lead reveal">An off-grid system that powers the 822 W blower and controls of a greenhouse heater for 6 hours a night with no sun. It's built from real catalogue parts and sized, wired and protected to the National Electrical Code within a fixed budget.</p>
+  <div class="phead reveal"><h2 data-fr="Système solaire PV et batterie hors réseau pour une serre du campus">Off-grid solar PV and battery system for a campus greenhouse</h2><span class="when" data-fr="SEPT. – DÉC. 2026">SEP – DEC 2026</span></div>
+  <div class="chips reveal"><span data-fr="Conception électrique">Power design</span><span>NEC 2023</span><span>Python</span></div>
+  <p class="lead reveal" data-fr="Un système hors réseau qui alimente le ventilateur de 822 W et les commandes du chauffage d'une serre pendant 6 heures chaque nuit, sans soleil. Il utilise de vrais composants du catalogue, dimensionnés, câblés et protégés selon le National Electrical Code, dans un budget fixe.">An off-grid system that powers the 822 W blower and controls of a greenhouse heater for 6 hours a night with no sun. It's built from real catalogue parts and sized, wired and protected to the National Electrical Code within a fixed budget.</p>
   <img class="frame reveal" src="solar_block.jpg" alt="System block diagram: four 440 W panels in series, DC disconnect, 3.6 kW inverter/charger, LiFePO4 battery with breaker, AC distribution to the heater, grounding and bonding" loading="lazy">
   <div class="kv reveal">
-    <div><b>4,932 Wh</b><span>daily load (822 W × 6 h)</span></div>
-    <div><b>1.76 kW</b><span>4 × 440 W bifacial, one series string</span></div>
-    <div><b>6.14 kWh</b><span>LiFePO₄ battery, 6.39 h runtime</span></div>
-    <div><b>176 V</b><span>worst-case string voltage at −10 °C, under 300 V max</span></div>
-    <div><b>1.9%</b><span>PV voltage drop (1.1% on the AC side)</span></div>
+    <div><b data-fr="4 932 Wh">4,932 Wh</b><span data-fr="consommation journalière (822 W × 6 h)">daily load (822 W × 6 h)</span></div>
+    <div><b data-fr="1,76 kW">1.76 kW</b><span data-fr="4 × 440 W bifaciaux, une seule chaîne série">4 × 440 W bifacial, one series string</span></div>
+    <div><b data-fr="6,14 kWh">6.14 kWh</b><span data-fr="batterie LiFePO₄, 6,39 h d'autonomie">LiFePO₄ battery, 6.39 h runtime</span></div>
+    <div><b>176 V</b><span data-fr="tension de chaîne la plus défavorable à −10 °C, sous les 300 V max">worst-case string voltage at −10 °C, under 300 V max</span></div>
+    <div><b data-fr="1,9 %">1.9%</b><span data-fr="chute de tension PV (1,1 % côté CA)">PV voltage drop (1.1% on the AC side)</span></div>
   </div>
   <div class="split">
     <div class="reveal">
-      <h3>What I did</h3>
+      <h3 data-fr="Ce que j'ai fait">What I did</h3>
       <ul class="pts">
-        <li>Ran the sizing calculations: daily load, array size at 3.5 peak sun hours with a 1.2 margin, battery capacity at 90% depth of discharge, and inverter rating.</li>
-        <li>Checked the string against the inverter at both temperature extremes: 128 V operating and 176 V at −10 °C (NEC 690.7), inside the 90–260 V MPPT window.</li>
-        <li>Applied NEC Articles 690, 706, 310 and 250 to size conductors, the DC disconnect, the battery breaker, the branch breaker and grounding.</li>
-        <li>Built an hourly energy-balance simulation of a winter week in Python, with array, inverter and standby losses. It showed about 80% solar coverage on an average December day and 70% over a week with two cloudy days, so I recommended a utility backup input and two more panels (about 120%) within the remaining budget.</li>
-        <li>Drew the system block diagram: DC power, AC power, grounding and bonding.</li>
+        <li data-fr="J'ai fait les calculs de dimensionnement : consommation journalière, taille du champ à 3,5 heures d'ensoleillement crête avec une marge de 1,2, capacité de batterie à 90 % de profondeur de décharge, et puissance de l'onduleur.">Ran the sizing calculations: daily load, array size at 3.5 peak sun hours with a 1.2 margin, battery capacity at 90% depth of discharge, and inverter rating.</li>
+        <li data-fr="J'ai vérifié la chaîne par rapport à l'onduleur aux deux extrêmes de température : 128 V en fonctionnement et 176 V à −10 °C (NEC 690.7), dans la plage MPPT de 90–260 V.">Checked the string against the inverter at both temperature extremes: 128 V operating and 176 V at −10 °C (NEC 690.7), inside the 90–260 V MPPT window.</li>
+        <li data-fr="J'ai appliqué les articles 690, 706, 310 et 250 du NEC pour dimensionner les conducteurs, le sectionneur CC, le disjoncteur batterie, le disjoncteur de départ et la mise à la terre.">Applied NEC Articles 690, 706, 310 and 250 to size conductors, the DC disconnect, the battery breaker, the branch breaker and grounding.</li>
+        <li data-fr="J'ai codé en Python une simulation horaire du bilan énergétique d'une semaine d'hiver, avec les pertes du champ, de l'onduleur et en veille. Elle montrait une couverture solaire d'environ 80 % un jour moyen de décembre et de 70 % sur une semaine avec deux jours nuageux ; j'ai donc recommandé une entrée de secours sur le réseau et deux panneaux de plus (environ 120 %) dans le budget restant.">Built an hourly energy-balance simulation of a winter week in Python, with array, inverter and standby losses. It showed about 80% solar coverage on an average December day and 70% over a week with two cloudy days, so I recommended a utility backup input and two more panels (about 120%) within the remaining budget.</li>
+        <li data-fr="J'ai dessiné le schéma fonctionnel du système : puissance CC, puissance CA, mise à la terre et liaisons équipotentielles.">Drew the system block diagram: DC power, AC power, grounding and bonding.</li>
       </ul>
     </div>
-    <div class="note reveal">
+    <div class="note reveal" data-fr="&lt;strong&gt;Pourquoi une seule chaîne de quatre panneaux ?&lt;/strong&gt; Mettre les quatre panneaux de 440 W en série garde le courant autour de 14 A. Cela permet du câble 10 AWG (environ 5,3 mm²) sur 70 pieds (21 m), évite fusibles de chaîne et boîte de jonction, et garde la tension par grand froid sous la limite de 300 V de l'onduleur.">
       <strong>Why one string of four panels?</strong>
       Putting all four 440 W panels in series keeps the current near 14 A. That allows 10 AWG wire over a 70 ft run, needs no string fuses or combiner box, and still keeps the cold-weather voltage under the inverter's 300 V limit.
     </div>
   </div>
   <div class="gal reveal">
-    <figure><img src="solar_sim.jpg" class="fit" alt="Hourly battery state of charge and energy flows over a simulated winter week" loading="lazy"><figcaption>Hourly winter-week simulation: battery state of charge and energy flows.</figcaption></figure>
-    <figure><img src="solar_cost.jpg" class="fit" alt="Cost by category bar chart totalling $3,898.28" loading="lazy"><figcaption>Cost by category: $3,898.28 of $4,400, installation included.</figcaption></figure>
-    <figure><img src="solar_greenhouse.jpg" alt="The greenhouse the system powers" loading="lazy"><figcaption>The greenhouse whose heater the system powers.</figcaption></figure>
-    <figure><img src="solar_site.jpg" alt="Open ground beside the greenhouse for the array" loading="lazy"><figcaption>Site survey: open ground for a ground-mounted array.</figcaption></figure>
+    <figure><img src="solar_sim.jpg" class="fit" alt="Hourly battery state of charge and energy flows over a simulated winter week" loading="lazy"><figcaption data-fr="Simulation horaire d'une semaine d'hiver : état de charge de la batterie et flux d'énergie.">Hourly winter-week simulation: battery state of charge and energy flows.</figcaption></figure>
+    <figure><img src="solar_cost.jpg" class="fit" alt="Cost by category bar chart totalling $3,898.28" loading="lazy"><figcaption data-fr="Coût par catégorie : 3 898,28 $ sur 4 400 $, installation comprise.">Cost by category: $3,898.28 of $4,400, installation included.</figcaption></figure>
+    <figure><img src="solar_greenhouse.jpg" alt="The greenhouse the system powers" loading="lazy"><figcaption data-fr="La serre dont le système alimente le chauffage.">The greenhouse whose heater the system powers.</figcaption></figure>
+    <figure><img src="solar_site.jpg" alt="Open ground beside the greenhouse for the array" loading="lazy"><figcaption data-fr="Visite du site : terrain dégagé pour un champ au sol.">Site survey: open ground for a ground-mounted array.</figcaption></figure>
   </div>
 </div></section>
 
 <section class="proj ac-c" id="ac"><div class="wrap">
   <div class="sh reveal"><span class="no">CKT 02</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2>AC circuits: phasors, reactance, power transfer and transients</h2><span class="when">OCT – DEC 2026</span></div>
-  <div class="chips reveal"><span>Keysight oscilloscope &amp; DMM</span><span>NI Multisim</span><span>Python plots</span></div>
-  <p class="lead reveal">Bench measurements and simulations of the behaviour power systems are built on. In each lab I compared measurements against theory and explained every difference instead of rounding it away.</p>
+  <div class="phead reveal"><h2 data-fr="Circuits CA : phaseurs, réactance, transfert de puissance et régimes transitoires">AC circuits: phasors, reactance, power transfer and transients</h2><span class="when" data-fr="OCT. – DÉC. 2026">OCT – DEC 2026</span></div>
+  <div class="chips reveal"><span data-fr="Oscilloscope &amp;amp; multimètre Keysight">Keysight oscilloscope &amp; DMM</span><span>NI Multisim</span><span data-fr="Graphiques Python">Python plots</span></div>
+  <p class="lead reveal" data-fr="Des mesures sur banc et des simulations des phénomènes sur lesquels reposent les réseaux électriques. Dans chaque labo, j'ai comparé les mesures à la théorie et expliqué chaque écart au lieu de l'arrondir.">Bench measurements and simulations of the behaviour power systems are built on. In each lab I compared measurements against theory and explained every difference instead of rounding it away.</p>
 
   <div class="split">
     <div class="reveal">
-      <h3>Series RLC: why AC voltages add as phasors</h3>
+      <h3 data-fr="RLC série : pourquoi les tensions CA s'additionnent en phaseurs">Series RLC: why AC voltages add as phasors</h3>
       <ul class="pts">
-        <li>At 5 kHz, the resistor, inductor and capacitor voltages added to 2.644 V as plain numbers, 50% more than the 1.768 V source. With their phase angles, the phasor sum reproduced the source, which is Kirchhoff's voltage law for AC.</li>
-        <li>The phasor solution put the capacitor at −115.7°, within 3° of the −118.7° I measured on the oscilloscope.</li>
-        <li>The measurements gave the real parts: about 98.9 mH with 419 Ω of winding resistance, and a capacitor of about 49 nF. That showed the handout's 0.5 µF part list was a typo for 0.05 µF.</li>
-        <li>A second RLC circuit in Multisim matched calculated peaks within 0.04%.</li>
+        <li data-fr="À 5 kHz, les tensions de la résistance, de la bobine et du condensateur donnaient 2,644 V en simple addition, soit 50 % de plus que la source de 1,768 V. Avec leurs angles de phase, la somme des phaseurs retrouvait la source : c'est la loi des mailles de Kirchhoff en courant alternatif.">At 5 kHz, the resistor, inductor and capacitor voltages added to 2.644 V as plain numbers, 50% more than the 1.768 V source. With their phase angles, the phasor sum reproduced the source, which is Kirchhoff's voltage law for AC.</li>
+        <li data-fr="La résolution par phaseurs plaçait le condensateur à −115,7°, à moins de 3° des −118,7° que j'ai mesurés à l'oscilloscope.">The phasor solution put the capacitor at −115.7°, within 3° of the −118.7° I measured on the oscilloscope.</li>
+        <li data-fr="Les mesures ont donné les valeurs réelles : environ 98,9 mH avec 419 Ω de résistance de bobinage, et un condensateur d'environ 49 nF. Cela a montré que les 0,5 µF de la liste de composants étaient une coquille pour 0,05 µF.">The measurements gave the real parts: about 98.9 mH with 419 Ω of winding resistance, and a capacitor of about 49 nF. That showed the handout's 0.5 µF part list was a typo for 0.05 µF.</li>
+        <li data-fr="Un second circuit RLC sous Multisim correspondait aux crêtes calculées à 0,04 % près.">A second RLC circuit in Multisim matched calculated peaks within 0.04%.</li>
       </ul>
     </div>
     <img class="frame reveal" src="rlc_phasor.jpg" alt="Phasor diagram: V_R, V_L and V_C adding head to tail to the source phasor" loading="lazy">
   </div>
   <div class="gal reveal">
-    <figure><img src="rlc_bench.jpg" alt="RLC circuit on a breadboard with DMM readings" loading="lazy"><figcaption>The RLC circuit on the breadboard, with the source and resistor readings.</figcaption></figure>
-    <figure><img src="rlc_scope.jpg" alt="Oscilloscope showing source and capacitor waveforms" loading="lazy"><figcaption>Measuring the capacitor's phase against the source.</figcaption></figure>
-    <figure><img src="rlc_waves.jpg" class="fit" alt="Plot of component voltages over two periods" loading="lazy"><figcaption>Measured component voltages over two periods.</figcaption></figure>
-    <figure><img src="rlc_schematic.jpg" class="fit" alt="Series RLC schematic" loading="lazy"><figcaption>4.7 kΩ, 100 mH, 0.05 µF at 5 kHz.</figcaption></figure>
+    <figure><img src="rlc_bench.jpg" alt="RLC circuit on a breadboard with DMM readings" loading="lazy"><figcaption data-fr="Le circuit RLC sur la plaque d'essai, avec les mesures de la source et de la résistance.">The RLC circuit on the breadboard, with the source and resistor readings.</figcaption></figure>
+    <figure><img src="rlc_scope.jpg" alt="Oscilloscope showing source and capacitor waveforms" loading="lazy"><figcaption data-fr="Mesure de la phase du condensateur par rapport à la source.">Measuring the capacitor's phase against the source.</figcaption></figure>
+    <figure><img src="rlc_waves.jpg" class="fit" alt="Plot of component voltages over two periods" loading="lazy"><figcaption data-fr="Tensions mesurées des composants sur deux périodes.">Measured component voltages over two periods.</figcaption></figure>
+    <figure><img src="rlc_schematic.jpg" class="fit" alt="Series RLC schematic" loading="lazy"><figcaption data-fr="4,7 kΩ, 100 mH, 0,05 µF à 5 kHz.">4.7 kΩ, 100 mH, 0.05 µF at 5 kHz.</figcaption></figure>
   </div>
 
   <div class="subp">
     <div class="split">
       <div class="reveal">
-        <h3>Inductive reactance from 1 to 10 kHz</h3>
+        <h3 data-fr="Réactance inductive de 1 à 10 kHz">Inductive reactance from 1 to 10 kHz</h3>
         <ul class="pts">
-          <li>Measured a 100 mH inductor in a series RL circuit at ten frequencies. Reactance rose linearly from 693 Ω to 6,154 Ω, within about 2% of 2πfL from 2 kHz up.</li>
-          <li>Fitting the data separated the inductance (97.7 mH, within tolerance) from about 349 Ω of winding resistance, which explained a 10% excess at 1 kHz.</li>
-          <li>Including that resistance, the phasor sum matched the source within 0.32%.</li>
+          <li data-fr="J'ai mesuré une bobine de 100 mH dans un circuit RL série à dix fréquences. La réactance augmentait linéairement de 693 Ω à 6 154 Ω, à environ 2 % de 2πfL à partir de 2 kHz.">Measured a 100 mH inductor in a series RL circuit at ten frequencies. Reactance rose linearly from 693 Ω to 6,154 Ω, within about 2% of 2πfL from 2 kHz up.</li>
+          <li data-fr="L'ajustement des données a séparé l'inductance (97,7 mH, dans la tolérance) d'environ 349 Ω de résistance de bobinage, ce qui expliquait un excès de 10 % à 1 kHz.">Fitting the data separated the inductance (97.7 mH, within tolerance) from about 349 Ω of winding resistance, which explained a 10% excess at 1 kHz.</li>
+          <li data-fr="En tenant compte de cette résistance, la somme des phaseurs correspondait à la source à 0,32 % près.">Including that resistance, the phasor sum matched the source within 0.32%.</li>
         </ul>
       </div>
       <img class="frame reveal" src="xl_plot.jpg" alt="Inductive reactance versus frequency, measured points on the theoretical line" loading="lazy">
     </div>
     <div class="gal reveal">
-      <figure><img src="xl_voltages.jpg" class="fit" alt="Measured voltages versus frequency" loading="lazy"><figcaption>V_R and V_L vs. frequency: the plain sum overshoots the source, the phasor sum does not.</figcaption></figure>
-      <figure><img src="xl_setup.jpg" alt="RL circuit on the breadboard and resistor measurement" loading="lazy"><figcaption>The RL circuit and the measured 9.773 kΩ resistor.</figcaption></figure>
-      <figure><img src="xl_schematic.jpg" class="fit" alt="RL circuit schematic" loading="lazy"><figcaption>10 kΩ and 100 mH driven from 1 to 10 kHz.</figcaption></figure>
+      <figure><img src="xl_voltages.jpg" class="fit" alt="Measured voltages versus frequency" loading="lazy"><figcaption data-fr="V_R et V_L en fonction de la fréquence : la somme simple dépasse la source, la somme des phaseurs non.">V_R and V_L vs. frequency: the plain sum overshoots the source, the phasor sum does not.</figcaption></figure>
+      <figure><img src="xl_setup.jpg" alt="RL circuit on the breadboard and resistor measurement" loading="lazy"><figcaption data-fr="Le circuit RL et la résistance mesurée à 9,773 kΩ.">The RL circuit and the measured 9.773 kΩ resistor.</figcaption></figure>
+      <figure><img src="xl_schematic.jpg" class="fit" alt="RL circuit schematic" loading="lazy"><figcaption data-fr="10 kΩ et 100 mH alimentés de 1 à 10 kHz.">10 kΩ and 100 mH driven from 1 to 10 kHz.</figcaption></figure>
     </div>
   </div>
 
   <div class="subp">
     <div class="split">
       <div class="reveal">
-        <h3>Maximum power transfer and source resistance</h3>
+        <h3 data-fr="Transfert de puissance maximal et résistance de source">Maximum power transfer and source resistance</h3>
         <ul class="pts">
-          <li>In an earlier lab, every RMS reading came out about 5% low by the same ratio. I traced it to the signal generator's 50 Ω output resistance, and accounting for it brought every reading within 0.5% of theory.</li>
-          <li>A seven-load sweep then measured that resistance directly: 50.8–51.4 Ω (spec 50 Ω), with power peaking at about 15.4 mW when the load matched it.</li>
-          <li>On the DC supply, the output held 12.00 V down to 200 Ω (about 0.05 Ω internal). Below 120 Ω the supply switched to its 0.1 A current limit, so that power peak came from the limit, not the source resistance.</li>
-          <li>Maximum power transfer means only 50% efficiency, which is why power systems run far from matched load.</li>
+          <li data-fr="Dans un labo précédent, toutes les mesures efficaces sortaient environ 5 % trop basses, dans le même rapport. J'ai trouvé la cause : la résistance de sortie de 50 Ω du générateur de signaux. En la prenant en compte, chaque mesure revenait à 0,5 % de la théorie.">In an earlier lab, every RMS reading came out about 5% low by the same ratio. I traced it to the signal generator's 50 Ω output resistance, and accounting for it brought every reading within 0.5% of theory.</li>
+          <li data-fr="Un balayage sur sept charges a ensuite mesuré cette résistance directement : 50,8–51,4 Ω (50 Ω annoncés), avec un pic de puissance d'environ 15,4 mW quand la charge lui était égale.">A seven-load sweep then measured that resistance directly: 50.8–51.4 Ω (spec 50 Ω), with power peaking at about 15.4 mW when the load matched it.</li>
+          <li data-fr="Sur l'alimentation CC, la sortie tenait 12,00 V jusqu'à 200 Ω (environ 0,05 Ω interne). Sous 120 Ω, l'alimentation passait en limitation à 0,1 A : ce pic de puissance venait donc de la limite, pas de la résistance de source.">On the DC supply, the output held 12.00 V down to 200 Ω (about 0.05 Ω internal). Below 120 Ω the supply switched to its 0.1 A current limit, so that power peak came from the limit, not the source resistance.</li>
+          <li data-fr="Le transfert de puissance maximal implique un rendement de seulement 50 %, c'est pourquoi les réseaux électriques fonctionnent loin de l'adaptation de charge.">Maximum power transfer means only 50% efficiency, which is why power systems run far from matched load.</li>
         </ul>
       </div>
       <img class="frame reveal" src="pt_plot_ac.jpg" alt="Power versus load resistance for the AC source, peaking near 51 ohms" loading="lazy">
     </div>
     <div class="gal reveal">
-      <figure><img src="pt_plot_dc.jpg" class="fit" alt="Power versus load for the DC supply" loading="lazy"><figcaption>DC supply: the peak is set by the 0.1 A current limit.</figcaption></figure>
-      <figure><img src="pt_schematic.jpg" class="fit" alt="Source with internal resistance driving a variable load" loading="lazy"><figcaption>Model: source, internal r, variable load.</figcaption></figure>
-      <figure><img src="pt_dc_setup.jpg" alt="Keysight power supply and breadboard" loading="lazy"><figcaption>DC supply and load on the bench.</figcaption></figure>
-      <figure><img src="sin_bench.jpg" alt="Oscilloscope and breadboard" loading="lazy"><figcaption>The RMS measurement bench.</figcaption></figure>
+      <figure><img src="pt_plot_dc.jpg" class="fit" alt="Power versus load for the DC supply" loading="lazy"><figcaption data-fr="Alimentation CC : le pic est fixé par la limite de courant de 0,1 A.">DC supply: the peak is set by the 0.1 A current limit.</figcaption></figure>
+      <figure><img src="pt_schematic.jpg" class="fit" alt="Source with internal resistance driving a variable load" loading="lazy"><figcaption data-fr="Modèle : source, r interne, charge variable.">Model: source, internal r, variable load.</figcaption></figure>
+      <figure><img src="pt_dc_setup.jpg" alt="Keysight power supply and breadboard" loading="lazy"><figcaption data-fr="Alimentation CC et charge sur le banc.">DC supply and load on the bench.</figcaption></figure>
+      <figure><img src="sin_bench.jpg" alt="Oscilloscope and breadboard" loading="lazy"><figcaption data-fr="Le banc de mesure des valeurs efficaces.">The RMS measurement bench.</figcaption></figure>
     </div>
   </div>
 
   <div class="subp">
     <div class="split">
       <div class="reveal">
-        <h3>Waveforms and RL/RC transients</h3>
+        <h3 data-fr="Formes d'onde et régimes transitoires RL/RC">Waveforms and RL/RC transients</h3>
         <ul class="pts">
-          <li>Measured peak, peak-to-peak and true-RMS values of sine, square and triangle waves with the oscilloscope and a true-RMS DMM.</li>
-          <li>Simulated RL and RC step and natural responses in Multisim with time-delay switches. Time constants from 0.2 s to 2.4 s matched hand calculations, including a −199 V inductive kick when the inductor switched onto a new resistor.</li>
+          <li data-fr="J'ai mesuré les valeurs crête, crête à crête et efficaces vraies de signaux sinusoïdaux, carrés et triangulaires à l'oscilloscope et avec un multimètre TRMS.">Measured peak, peak-to-peak and true-RMS values of sine, square and triangle waves with the oscilloscope and a true-RMS DMM.</li>
+          <li data-fr="J'ai simulé sous Multisim les réponses indicielles et libres de circuits RL et RC avec des interrupteurs temporisés. Les constantes de temps de 0,2 s à 2,4 s correspondaient aux calculs à la main, y compris une surtension inductive de −199 V quand la bobine basculait sur une nouvelle résistance.">Simulated RL and RC step and natural responses in Multisim with time-delay switches. Time constants from 0.2 s to 2.4 s matched hand calculations, including a −199 V inductive kick when the inductor switched onto a new resistor.</li>
         </ul>
       </div>
       <img class="frame reveal" src="tr_rl.jpg" alt="RL step and natural response plot showing the negative voltage kick" loading="lazy">
     </div>
     <div class="gal reveal">
-      <figure><img src="tr_rc.jpg" class="fit" alt="RC step and natural response" loading="lazy"><figcaption>RC charge (τ = 0.706 s) and discharge (τ = 2.4 s).</figcaption></figure>
-      <figure><img src="sin_sine.jpg" alt="Sine wave on the oscilloscope" loading="lazy"><figcaption>Sine, 2 kHz.</figcaption></figure>
-      <figure><img src="sin_square.jpg" alt="Square wave on the oscilloscope" loading="lazy"><figcaption>Square.</figcaption></figure>
+      <figure><img src="tr_rc.jpg" class="fit" alt="RC step and natural response" loading="lazy"><figcaption data-fr="Charge RC (τ = 0,706 s) et décharge (τ = 2,4 s).">RC charge (τ = 0.706 s) and discharge (τ = 2.4 s).</figcaption></figure>
+      <figure><img src="sin_sine.jpg" alt="Sine wave on the oscilloscope" loading="lazy"><figcaption data-fr="Sinus, 2 kHz.">Sine, 2 kHz.</figcaption></figure>
+      <figure><img src="sin_square.jpg" alt="Square wave on the oscilloscope" loading="lazy"><figcaption data-fr="Carré.">Square.</figcaption></figure>
       <figure><img src="sin_tri.jpg" alt="Triangle wave on the oscilloscope" loading="lazy"><figcaption>Triangle.</figcaption></figure>
     </div>
   </div>
@@ -465,125 +469,125 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
 
 <section class="proj dc-c" id="dc"><div class="wrap">
   <div class="sh reveal"><span class="no">CKT 03</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2>DC networks, Thevenin/Norton and op-amp amplifiers</h2><span class="when">AUG – OCT 2026</span></div>
-  <div class="chips reveal"><span>Keysight DMM &amp; DC supply</span><span>NI Multisim</span></div>
+  <div class="phead reveal"><h2 data-fr="Réseaux CC, Thévenin/Norton et amplificateurs opérationnels">DC networks, Thevenin/Norton and op-amp amplifiers</h2><span class="when" data-fr="AOÛT – OCT. 2026">AUG – OCT 2026</span></div>
+  <div class="chips reveal"><span data-fr="Multimètre &amp;amp; alimentation CC Keysight">Keysight DMM &amp; DC supply</span><span>NI Multisim</span></div>
   <div class="split">
     <div class="reveal">
-      <h3>A 10-resistor network reduced to two equivalents</h3>
+      <h3 data-fr="Un réseau de 10 résistances réduit à deux équivalents">A 10-resistor network reduced to two equivalents</h3>
       <ul class="pts">
-        <li>Measured V<sub>TH</sub> = 5.498 V, I<sub>N</sub> = 3.136 mA and R<sub>TH</sub> = 1.753 kΩ, all within 0.3% of hand analysis. Mesh and nodal predictions matched the bench within 0.03 V.</li>
-        <li>Short-circuit currents first read 2.1–3.9% low. I traced that to about 100 Ω of ammeter burden resistance; correcting for it brought every Norton current within 0.3%.</li>
+        <li data-fr="J'ai mesuré V&lt;sub&gt;TH&lt;/sub&gt; = 5,498 V, I&lt;sub&gt;N&lt;/sub&gt; = 3,136 mA et R&lt;sub&gt;TH&lt;/sub&gt; = 1,753 kΩ, tous à 0,3 % du calcul à la main. Les prédictions par mailles et par nœuds correspondaient au banc à 0,03 V près.">Measured V<sub>TH</sub> = 5.498 V, I<sub>N</sub> = 3.136 mA and R<sub>TH</sub> = 1.753 kΩ, all within 0.3% of hand analysis. Mesh and nodal predictions matched the bench within 0.03 V.</li>
+        <li data-fr="Les courants de court-circuit sortaient d'abord 2,1–3,9 % trop bas. J'ai trouvé environ 100 Ω de résistance interne de l'ampèremètre ; après correction, chaque courant de Norton revenait à 0,3 % près.">Short-circuit currents first read 2.1–3.9% low. I traced that to about 100 Ω of ammeter burden resistance; correcting for it brought every Norton current within 0.3%.</li>
       </ul>
-      <h3 style="margin-top:28px">741 inverting amplifiers</h3>
+      <h3 style="margin-top:28px" data-fr="Amplificateurs inverseurs 741">741 inverting amplifiers</h3>
       <ul class="pts">
-        <li>Set gains of −1, −0.5 and −10 with resistor ratios on ±15 V supplies. Line fits gave −1.0007, −0.5004 and −10.026, with 41 of 44 readings within 0.41% of theory.</li>
-        <li>Mapped output saturation at about +13.5 V and −14.2 V, and compared every circuit with Multisim.</li>
+        <li data-fr="J'ai réglé des gains de −1, −0,5 et −10 par rapports de résistances, sous alimentation ±15 V. Les régressions donnaient −1,0007, −0,5004 et −10,026, avec 41 mesures sur 44 à moins de 0,41 % de la théorie.">Set gains of −1, −0.5 and −10 with resistor ratios on ±15 V supplies. Line fits gave −1.0007, −0.5004 and −10.026, with 41 of 44 readings within 0.41% of theory.</li>
+        <li data-fr="J'ai relevé la saturation de sortie à environ +13,5 V et −14,2 V, et comparé chaque circuit avec Multisim.">Mapped output saturation at about +13.5 V and −14.2 V, and compared every circuit with Multisim.</li>
       </ul>
     </div>
     <img class="frame reveal" src="th_schematic.jpg" alt="The 10-resistor network schematic" loading="lazy">
   </div>
   <div class="gal reveal">
-    <figure><img src="th_equiv.jpg" class="fit" alt="Thevenin equivalent 5.498 V, 1.753 kilo-ohm" loading="lazy"><figcaption>Thevenin equivalent.</figcaption></figure>
-    <figure><img src="th_norton.jpg" class="fit" alt="Norton equivalent 3.136 mA" loading="lazy"><figcaption>Norton equivalent.</figcaption></figure>
-    <figure><img src="th_meas_v.jpg" alt="DMM reading 5.498 V" loading="lazy"><figcaption>Measuring V<sub>TH</sub>: 5.498 V.</figcaption></figure>
-    <figure><img src="oa_setup.jpg" alt="Op-amp circuit with supplies and DMM" loading="lazy"><figcaption>741 amplifier on ±15 V, output read at −14.2 V saturation.</figcaption></figure>
-    <figure><img src="oa_schematic.jpg" class="fit" alt="Inverting amplifier schematic" loading="lazy"><figcaption>Inverting amplifier.</figcaption></figure>
+    <figure><img src="th_equiv.jpg" class="fit" alt="Thevenin equivalent 5.498 V, 1.753 kilo-ohm" loading="lazy"><figcaption data-fr="Équivalent de Thévenin.">Thevenin equivalent.</figcaption></figure>
+    <figure><img src="th_norton.jpg" class="fit" alt="Norton equivalent 3.136 mA" loading="lazy"><figcaption data-fr="Équivalent de Norton.">Norton equivalent.</figcaption></figure>
+    <figure><img src="th_meas_v.jpg" alt="DMM reading 5.498 V" loading="lazy"><figcaption data-fr="Mesure de V&lt;sub&gt;TH&lt;/sub&gt; : 5,498 V.">Measuring V<sub>TH</sub>: 5.498 V.</figcaption></figure>
+    <figure><img src="oa_setup.jpg" alt="Op-amp circuit with supplies and DMM" loading="lazy"><figcaption data-fr="Amplificateur 741 sous ±15 V, sortie relevée à −14,2 V en saturation.">741 amplifier on ±15 V, output read at −14.2 V saturation.</figcaption></figure>
+    <figure><img src="oa_schematic.jpg" class="fit" alt="Inverting amplifier schematic" loading="lazy"><figcaption data-fr="Amplificateur inverseur.">Inverting amplifier.</figcaption></figure>
   </div>
 </div></section>
 
 <section class="proj ac-c" id="hex"><div class="wrap">
   <div class="sh reveal"><span class="no">CKT 04</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2>Binary-to-hex seven-segment decoder</h2><span class="when">NOV 2026</span></div>
-  <div class="chips reveal"><span>Individual project</span><span>Karnaugh maps</span><span>NI Multisim</span></div>
-  <p class="lead reveal">A combinational circuit that turns a 4-bit input into the seven signals for a display showing 0–9 and A–F, designed alone from a written specification to a verified simulation.</p>
+  <div class="phead reveal"><h2 data-fr="Décodeur binaire-hexadécimal pour afficheur 7 segments">Binary-to-hex seven-segment decoder</h2><span class="when" data-fr="NOV. 2026">NOV 2026</span></div>
+  <div class="chips reveal"><span data-fr="Projet individuel">Individual project</span><span data-fr="Tableaux de Karnaugh">Karnaugh maps</span><span>NI Multisim</span></div>
+  <p class="lead reveal" data-fr="Un circuit combinatoire qui transforme une entrée de 4 bits en sept signaux pour un afficheur de 0–9 et A–F, conçu seul, du cahier des charges jusqu'à la simulation validée.">A combinational circuit that turns a 4-bit input into the seven signals for a display showing 0–9 and A–F, designed alone from a written specification to a verified simulation.</p>
   <img class="frame reveal" src="hex_digits.jpg" alt="All sixteen hexadecimal characters on seven-segment displays" loading="lazy">
   <div class="split">
     <div class="reveal">
       <ul class="pts">
-        <li>Wrote the 16-row truth table and minimized each of the seven segments with a 4-variable K-map, finding the prime and essential prime implicants.</li>
-        <li>Cut the design from 78 four-input AND terms (canonical form) to 35 AND, 7 OR and 4 NOT gates.</li>
-        <li>Checked every expression with Multisim's Logic Converter, built the circuit and verified all 16 inputs.</li>
-        <li>Estimated an equivalent 74LS-series hardware build at about $28 in parts.</li>
+        <li data-fr="J'ai écrit la table de vérité de 16 lignes et simplifié chacun des sept segments avec un tableau de Karnaugh à 4 variables, en identifiant les impliquants premiers et essentiels.">Wrote the 16-row truth table and minimized each of the seven segments with a 4-variable K-map, finding the prime and essential prime implicants.</li>
+        <li data-fr="J'ai réduit le circuit de 78 termes ET à quatre entrées (forme canonique) à 35 portes ET, 7 OU et 4 NON.">Cut the design from 78 four-input AND terms (canonical form) to 35 AND, 7 OR and 4 NOT gates.</li>
+        <li data-fr="J'ai vérifié chaque expression avec le Logic Converter de Multisim, construit le circuit et validé les 16 entrées.">Checked every expression with Multisim's Logic Converter, built the circuit and verified all 16 inputs.</li>
+        <li data-fr="J'ai estimé une réalisation équivalente en série 74LS à environ 28 $ de composants.">Estimated an equivalent 74LS-series hardware build at about $28 in parts.</li>
       </ul>
-      <div class="kv"><div><b>78 → 35</b><span>AND gates</span></div><div><b>16 / 16</b><span>inputs verified</span></div><div><b>≈ $28</b><span>hardware estimate</span></div></div>
+      <div class="kv"><div><b>78 → 35</b><span data-fr="portes ET">AND gates</span></div><div><b>16 / 16</b><span data-fr="entrées validées">inputs verified</span></div><div><b data-fr="≈ 28 $">≈ $28</b><span data-fr="estimation matériel">hardware estimate</span></div></div>
     </div>
     <div class="gal reveal" style="margin-top:0">
-      <figure><img src="hex_kmap.jpg" class="fit" alt="K-map for segment a" loading="lazy"><figcaption>K-map for segment a.</figcaption></figure>
-      <figure><img src="hex_gates.jpg" class="fit" alt="Gate circuit for segment a" loading="lazy"><figcaption>Its minimized AND-OR circuit.</figcaption></figure>
+      <figure><img src="hex_kmap.jpg" class="fit" alt="K-map for segment a" loading="lazy"><figcaption data-fr="Tableau de Karnaugh du segment a.">K-map for segment a.</figcaption></figure>
+      <figure><img src="hex_gates.jpg" class="fit" alt="Gate circuit for segment a" loading="lazy"><figcaption data-fr="Son circuit ET-OU simplifié.">Its minimized AND-OR circuit.</figcaption></figure>
     </div>
   </div>
 </div></section>
 
 <section class="proj ac-c" id="digital"><div class="wrap">
   <div class="sh reveal"><span class="no">CKT 05</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2>Digital hardware on 7400-series TTL</h2><span class="when">AUG – NOV 2026</span></div>
-  <div class="chips reveal"><span>Digital trainer</span><span>Breadboard</span><span>NI Multisim</span></div>
+  <div class="phead reveal"><h2 data-fr="Électronique numérique en TTL série 7400">Digital hardware on 7400-series TTL</h2><span class="when" data-fr="AOÛT – NOV. 2026">AUG – NOV 2026</span></div>
+  <div class="chips reveal"><span data-fr="Maquette numérique">Digital trainer</span><span data-fr="Plaque d'essai">Breadboard</span><span>NI Multisim</span></div>
   <div class="split">
     <div class="reveal">
       <ul class="pts">
-        <li><strong>Counter:</strong> cascaded two 74192 decade counters through their carry and borrow outputs into a 00–99 up/down counter on two seven-segment displays.</li>
-        <li><strong>Shift register:</strong> joined two 74LS194s into an 8-bit ring that rotated a pattern in both directions with no bits lost, switching modes with only two control bits.</li>
-        <li><strong>Adder:</strong> wired a 3-bit ripple-carry adder from XOR, AND and NAND gates; 111 + 111 = 1110 lit the carry LED.</li>
-        <li><strong>Keypad to display:</strong> a 74LS147 priority encoder and 74LS47 decoder/driver showed all 10 digits.</li>
-        <li><strong>Logic minimization:</strong> cut a 5-variable function from about 14 gates to 9 with K-maps and built AND-OR and NAND-only versions.</li>
+        <li data-fr="&lt;strong&gt;Compteur :&lt;/strong&gt; deux compteurs décimaux 74192 mis en cascade par leurs sorties de retenue et d'emprunt, pour un compteur/décompteur 00–99 sur deux afficheurs 7 segments."><strong>Counter:</strong> cascaded two 74192 decade counters through their carry and borrow outputs into a 00–99 up/down counter on two seven-segment displays.</li>
+        <li data-fr="&lt;strong&gt;Registre à décalage :&lt;/strong&gt; deux 74LS194 reliés en anneau de 8 bits, qui faisait tourner un motif dans les deux sens sans perte de bit, en changeant de mode avec seulement deux bits de commande."><strong>Shift register:</strong> joined two 74LS194s into an 8-bit ring that rotated a pattern in both directions with no bits lost, switching modes with only two control bits.</li>
+        <li data-fr="&lt;strong&gt;Additionneur :&lt;/strong&gt; additionneur 3 bits à propagation de retenue câblé avec des portes XOR, ET et NON-ET ; 111 + 111 = 1110 allumait la LED de retenue."><strong>Adder:</strong> wired a 3-bit ripple-carry adder from XOR, AND and NAND gates; 111 + 111 = 1110 lit the carry LED.</li>
+        <li data-fr="&lt;strong&gt;Clavier vers afficheur :&lt;/strong&gt; un encodeur de priorité 74LS147 et un décodeur/pilote 74LS47 affichaient les 10 chiffres."><strong>Keypad to display:</strong> a 74LS147 priority encoder and 74LS47 decoder/driver showed all 10 digits.</li>
+        <li data-fr="&lt;strong&gt;Simplification logique :&lt;/strong&gt; une fonction à 5 variables réduite d'environ 14 portes à 9 avec des tableaux de Karnaugh, réalisée en version ET-OU et tout NON-ET."><strong>Logic minimization:</strong> cut a 5-variable function from about 14 gates to 9 with K-maps and built AND-OR and NAND-only versions.</li>
       </ul>
     </div>
     <img class="frame reveal" src="cnt_trainer.jpg" alt="Two-digit counter running on the digital trainer" loading="lazy">
   </div>
-  <h3 class="reveal" style="font-size:24px;margin:40px 0 4px">Running on the bench</h3>
+  <h3 class="reveal" style="font-size:24px;margin:40px 0 4px" data-fr="En fonctionnement sur le banc">Running on the bench</h3>
   <div class="vids reveal">
-    <figure><video src="counter.mp4" poster="counter.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>The 00–99 counter counting on the trainer's clock.</figcaption></figure>
-    <figure><video src="ring_a.mp4" poster="ring_a.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>The 8-bit ring shifting one way…</figcaption></figure>
-    <figure><video src="ring_b.mp4" poster="ring_b.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>…and the other way, after changing only the two mode bits.</figcaption></figure>
+    <figure><video src="counter.mp4" poster="counter.jpg" controls="" muted="" loop="" playsinline="" preload="metadata"></video><figcaption data-fr="Le compteur 00–99 en marche sur l'horloge de la maquette.">The 00–99 counter counting on the trainer's clock.</figcaption></figure>
+    <figure><video src="ring_a.mp4" poster="ring_a.jpg" controls="" muted="" loop="" playsinline="" preload="metadata"></video><figcaption data-fr="L'anneau de 8 bits qui décale dans un sens…">The 8-bit ring shifting one way…</figcaption></figure>
+    <figure><video src="ring_b.mp4" poster="ring_b.jpg" controls="" muted="" loop="" playsinline="" preload="metadata"></video><figcaption data-fr="…puis dans l'autre, en changeant seulement les deux bits de mode.">…and the other way, after changing only the two mode bits.</figcaption></figure>
   </div>
   <div class="gal reveal">
-    <figure><img src="cnt_strip.jpg" class="fit" alt="Counter display frames rolling over" loading="lazy"><figcaption>Display frames as the count rolls over from 29 to 30.</figcaption></figure>
-    <figure><img src="cnt_timing.jpg" class="fit" alt="Timing diagram of the cascaded counters" loading="lazy"><figcaption>Timing: the 1s carry clocks the 10s counter.</figcaption></figure>
-    <figure><img src="sr_leds.jpg" alt="LEDs showing the pattern rotating" loading="lazy"><figcaption>The 8-bit ring rotating, frame by frame.</figcaption></figure>
-    <figure><img src="add_trainer.jpg" alt="3-bit adder on the trainer" loading="lazy"><figcaption>The 3-bit adder showing a sum.</figcaption></figure>
-    <figure><img src="add_block.jpg" class="fit" alt="Adder block diagram" loading="lazy"><figcaption>Half adder plus two full adders, carry rippling left.</figcaption></figure>
-    <figure><img src="kp_keys.jpg" alt="Display for each keypad key" loading="lazy"><figcaption>Every key from 0 to 9 on the display.</figcaption></figure>
-    <figure><img src="ks_kmaps.jpg" class="fit" alt="Five-variable K-maps" loading="lazy"><figcaption>5-variable K-map minimization.</figcaption></figure>
-    <figure><img src="ks_nand.jpg" class="fit" alt="NAND-only circuit" loading="lazy"><figcaption>The NAND-only version.</figcaption></figure>
+    <figure><img src="cnt_strip.jpg" class="fit" alt="Counter display frames rolling over" loading="lazy"><figcaption data-fr="Images de l'afficheur quand le comptage passe de 29 à 30.">Display frames as the count rolls over from 29 to 30.</figcaption></figure>
+    <figure><img src="cnt_timing.jpg" class="fit" alt="Timing diagram of the cascaded counters" loading="lazy"><figcaption data-fr="Chronogramme : la retenue des unités cadence le compteur des dizaines.">Timing: the 1s carry clocks the 10s counter.</figcaption></figure>
+    <figure><img src="sr_leds.jpg" alt="LEDs showing the pattern rotating" loading="lazy"><figcaption data-fr="L'anneau de 8 bits en rotation, image par image.">The 8-bit ring rotating, frame by frame.</figcaption></figure>
+    <figure><img src="add_trainer.jpg" alt="3-bit adder on the trainer" loading="lazy"><figcaption data-fr="L'additionneur 3 bits affichant une somme.">The 3-bit adder showing a sum.</figcaption></figure>
+    <figure><img src="add_block.jpg" class="fit" alt="Adder block diagram" loading="lazy"><figcaption data-fr="Un demi-additionneur et deux additionneurs complets, la retenue se propageant vers la gauche.">Half adder plus two full adders, carry rippling left.</figcaption></figure>
+    <figure><img src="kp_keys.jpg" alt="Display for each keypad key" loading="lazy"><figcaption data-fr="Chaque touche de 0 à 9 sur l'afficheur.">Every key from 0 to 9 on the display.</figcaption></figure>
+    <figure><img src="ks_kmaps.jpg" class="fit" alt="Five-variable K-maps" loading="lazy"><figcaption data-fr="Simplification par tableaux de Karnaugh à 5 variables.">5-variable K-map minimization.</figcaption></figure>
+    <figure><img src="ks_nand.jpg" class="fit" alt="NAND-only circuit" loading="lazy"><figcaption data-fr="La version tout NON-ET.">The NAND-only version.</figcaption></figure>
   </div>
 </div></section>
 
 <section id="experience" class="proj dc-c"><div class="wrap">
-  <div class="sh reveal"><span class="no">EXPERIENCE</span><span class="ln"></span></div>
-  <h2 class="big reveal">Leading a team while studying full-time.</h2>
+  <div class="sh reveal"><span class="no" data-fr="EXPÉRIENCE">EXPERIENCE</span><span class="ln"></span></div>
+  <h2 class="big reveal" data-fr="Diriger une équipe tout en étudiant à plein temps.">Leading a team while studying full-time.</h2>
   <div class="job reveal">
-    <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.2c2.8.2 5 2.6 5 5.8"/></svg></div>
+    <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17.5" cy="9" r="2.4"></circle><path d="M16 14.2c2.8.2 5 2.6 5 5.8"></path></svg></div>
     <div>
-      <h3>Valet Manager · River Oaks Country Club</h3>
-      <div class="meta">HOUSTON, TX · JUN 2024 – PRESENT · PART-TIME</div>
+      <h3 data-fr="Responsable des voituriers · River Oaks Country Club">Valet Manager · River Oaks Country Club</h3>
+      <div class="meta" data-fr="HOUSTON, TX · JUIN 2024 – AUJOURD'HUI · TEMPS PARTIEL">HOUSTON, TX · JUN 2024 – PRESENT · PART-TIME</div>
       <ul class="pts">
-        <li>Lead a team of 10 valet attendants, scaling to 15 for high-volume member events; assign posts and direct vehicle flow.</li>
-        <li>Schedule and train new attendants and resolve member issues on the spot, keeping operations running without delays.</li>
+        <li data-fr="Je dirige une équipe de 10 voituriers, jusqu'à 15 lors des grands événements ; j'attribue les postes et je gère la circulation des véhicules.">Lead a team of 10 valet attendants, scaling to 15 for high-volume member events; assign posts and direct vehicle flow.</li>
+        <li data-fr="J'établis les plannings, je forme les nouveaux voituriers et je règle les problèmes des membres sur place, pour un service sans retard.">Schedule and train new attendants and resolve member issues on the spot, keeping operations running without delays.</li>
       </ul>
-      <div class="track"><span>ATTENDANT · SEP 2022</span><i></i><span class="now">MANAGER · JUN 2024</span></div>
+      <div class="track"><span data-fr="VOITURIER · SEPT. 2022">ATTENDANT · SEP 2022</span><i></i><span class="now" data-fr="RESPONSABLE · JUIN 2024">MANAGER · JUN 2024</span></div>
     </div>
   </div>
 </div></section>
 
 <section id="skills" class="proj ac-c"><div class="wrap">
-  <div class="sh reveal"><span class="no">SKILLS</span><span class="ln"></span></div>
-  <h2 class="big reveal">Toolkit.</h2>
+  <div class="sh reveal"><span class="no" data-fr="COMPÉTENCES">SKILLS</span><span class="ln"></span></div>
+  <h2 class="big reveal" data-fr="Boîte à outils.">Toolkit.</h2>
   <div class="skills">
-    <div class="sk dc-c reveal"><h3>Power &amp; energy</h3><div><span>PV system sizing</span><span>Battery storage</span><span>MPPT</span><span>NEC 690 / 706 / 250</span><span>Conductor sizing</span><span>Voltage drop</span></div></div>
-    <div class="sk ac-c reveal"><h3>Circuit analysis</h3><div><span>Mesh &amp; nodal</span><span>Thevenin / Norton</span><span>Phasors</span><span>Reactance</span><span>RL/RC transients</span><span>AC power</span><span>Op-amps</span></div></div>
-    <div class="sk ac-c reveal"><h3>Digital design</h3><div><span>K-maps</span><span>NAND-only logic</span><span>Counters</span><span>Shift registers</span><span>Adders</span><span>Encoders / decoders</span><span>7400-series TTL</span></div></div>
-    <div class="sk dc-c reveal"><h3>Lab &amp; software</h3><div><span>Keysight scope &amp; DMM</span><span>Function generators</span><span>DC supplies</span><span>NI Multisim</span><span>MATLAB</span><span>Simulink</span><span>Python</span><span>AutoCAD</span><span>Excel</span></div></div>
+    <div class="sk dc-c reveal"><h3 data-fr="Énergie &amp;amp; puissance">Power &amp; energy</h3><div><span data-fr="Dimensionnement PV">PV system sizing</span><span data-fr="Stockage par batterie">Battery storage</span><span>MPPT</span><span>NEC 690 / 706 / 250</span><span data-fr="Dimensionnement des conducteurs">Conductor sizing</span><span data-fr="Chute de tension">Voltage drop</span></div></div>
+    <div class="sk ac-c reveal"><h3 data-fr="Analyse de circuits">Circuit analysis</h3><div><span data-fr="Mailles &amp;amp; nœuds">Mesh &amp; nodal</span><span data-fr="Thévenin / Norton">Thevenin / Norton</span><span data-fr="Phaseurs">Phasors</span><span data-fr="Réactance">Reactance</span><span data-fr="Transitoires RL/RC">RL/RC transients</span><span data-fr="Puissance CA">AC power</span><span data-fr="Ampli-op">Op-amps</span></div></div>
+    <div class="sk ac-c reveal"><h3 data-fr="Conception numérique">Digital design</h3><div><span data-fr="Tableaux de Karnaugh">K-maps</span><span data-fr="Logique tout NON-ET">NAND-only logic</span><span data-fr="Compteurs">Counters</span><span data-fr="Registres à décalage">Shift registers</span><span data-fr="Additionneurs">Adders</span><span data-fr="Encodeurs / décodeurs">Encoders / decoders</span><span data-fr="TTL série 7400">7400-series TTL</span></div></div>
+    <div class="sk dc-c reveal"><h3 data-fr="Labo &amp;amp; logiciels">Lab &amp; software</h3><div><span data-fr="Oscilloscope &amp;amp; multimètre Keysight">Keysight scope &amp; DMM</span><span data-fr="Générateurs de fonctions">Function generators</span><span data-fr="Alimentations CC">DC supplies</span><span>NI Multisim</span><span>MATLAB</span><span>Simulink</span><span>Python</span><span>AutoCAD</span><span>Excel</span></div></div>
   </div>
 </div></section>
 
 <section id="contact" style="padding-top:20px"><div class="wrap">
   <div class="contact reveal">
-    <h2>Let's talk power.</h2>
-    <p>Open to internships in power, energy and electrical design. The fastest way to reach me is by email or LinkedIn.</p>
+    <h2 data-fr="Parlons énergie.">Let's talk power.</h2>
+    <p data-fr="Ouvert aux stages en énergie, réseaux électriques et conception électrique. Le plus simple pour me joindre : par e-mail ou sur LinkedIn.">Open to internships in power, energy and electrical design. The fastest way to reach me is by email or LinkedIn.</p>
     <div class="cta">
       <a class="btn pri" href="mailto:ssangare069@gmail.com">ssangare069@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/sekou-sangare-ee" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download>↓ Résumé (PDF)</a>
+      <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download="" data-fr="↓ CV en anglais (PDF)">↓ Résumé (PDF)</a>
     </div>
   </div>
 </div></section>
@@ -614,17 +618,30 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
     let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('act',i===cur))};
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 
+  /* language: English by default */
+  var lang='en';
+  const T={en:document.title,fr:'Sekou Sangare · Portfolio génie électrique & énergie'};
+  const L=l=>{lang=l;document.documentElement.lang=l;document.title=T[l];
+    document.querySelectorAll('[data-fr]').forEach(e=>{if(e.dataset.en===undefined)e.dataset.en=e.innerHTML;e.innerHTML=l==='fr'?e.dataset.fr:e.dataset.en});
+    document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+    try{localStorage.setItem('lang',l)}catch(_){}
+    if(typeof set==='function')set(night)};
+  document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L(b.dataset.l);if(b.dataset.l==='fr'&&!location.hash)history.replaceState(null,'','#fr');if(b.dataset.l==='en'&&location.hash==='#fr')history.replaceState(null,'',location.pathname)});
+
   /* live system: day / night */
   const sys=document.querySelector('#sys svg'),bDay=document.getElementById('tDay'),bNight=document.getElementById('tNight');
   const kPv=document.getElementById('kPv'),kSoc=document.getElementById('kSoc'),bar=document.getElementById('socBar'),bt=document.getElementById('batTxt'),pvV=document.getElementById('pvV');
   let night=false,soc=68,manual=false;
   const set=n=>{night=n;sys.classList.toggle('night',n);bDay.classList.toggle('on',!n);bNight.classList.toggle('on',n);bNight.classList.toggle('n',n);
-    kPv.textContent=n?'0 W':'1.76 kW';bt.textContent=n?'DISCHARGING':'CHARGING';bt.setAttribute('fill',n?'#ffb547':'#3ee08f');pvV.textContent=n?'0 V · 0 A':'128 V · 14 A'};
+    const fr=lang==='fr';kPv.textContent=n?'0 W':(fr?'1,76 kW':'1.76 kW');bt.textContent=n?(fr?'DÉCHARGE':'DISCHARGING'):(fr?'EN CHARGE':'CHARGING');bt.setAttribute('fill',n?'#ffb547':'#3ee08f');pvV.textContent=n?'0 V · 0 A':'128 V · 14 A'};
   bDay.onclick=()=>{manual=true;set(false)};bNight.onclick=()=>{manual=true;set(true)};
-  setInterval(()=>{soc=Math.max(20,Math.min(100,soc+(night?-.6:.5)));kSoc.textContent=Math.round(soc)+'%';bar.setAttribute('width',(112*soc/100).toFixed(1));
+  setInterval(()=>{soc=Math.max(20,Math.min(100,soc+(night?-.6:.5)));kSoc.textContent=Math.round(soc)+(lang==='fr'?' %':'%');bar.setAttribute('width',(112*soc/100).toFixed(1));
     bar.setAttribute('fill',soc<35?'#ffb547':'#3ee08f')},250);
   setInterval(()=>{if(!manual)set(!night)},7000);
+  let st=null;try{st=localStorage.getItem('lang')}catch(_){}
+  if(location.hash==='#fr'||st==='fr')L('fr');
 }
 </script>
-</body>
-</html>
+
+
+</body></html>
