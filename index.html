@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sekou Sangare Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: an engineering portfolio for recruiters, calm and exact
+   IDEA a power-system drawing set: DC runs in orange, AC in blue, like his own block diagram
+   PICTURE the solar system block diagram, large, as the first screen's centrepiece
+   COLOUR white sheet, near-black ink, DC orange #c9690f, AC blue #1f5fa8, grounding green only in keys
+   TYPE IBM Plex Sans Condensed 700 for titles + IBM Plex Sans for text
+   LAYOUT laptop: name and figures in a band, diagram full width beneath; phone: name, diagram, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1215);--ink:light-dark(#14171a,#e9ecef);--mut:light-dark(#566069,#9aa5ae);--rule:light-dark(#dfe3e7,#2a3036);--dc:light-dark(#c9690f,#f0a050);--ac:light-dark(#1f5fa8,#76a9e8);--card:light-dark(#f6f7f8,#171b1f);--band:light-dark(#14171a,#090b0d);--bandink:#f2f4f6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+a{color:var(--ac)}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:var(--bandink)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.top h1{font-size:clamp(38px,5.4vw,58px)}
+.top .role{font-size:18px;margin:10px 0 0;color:#c9d1d8;max-width:38em}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:15px}
+.links a{color:#9cc4f2}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2c3338;border:1px solid #2c3338}
+.figs div{background:var(--band);padding:14px 16px}
+.figs b{display:block;font:700 clamp(24px,3vw,32px)/1.1 "IBM Plex Sans Condensed",sans-serif;white-space:nowrap}
+.figs b.dc{color:#f0a050}.figs b.ac{color:#8ab8ee}
+.figs span{font-size:14px;color:#b5bec6}
+@media(max-width:760px){.top .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+  <div class="wrap">
+    <div>
+      <h1>Sekou Sangare</h1>
+      <p class="role">Electrical engineering student focused on power and energy systems. I design, build and measure circuits, and I trace every unexpected reading back to its cause.</p>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/sekou-sangare-ee">linkedin.com/in/sekou-sangare-ee</a>
+        <span>ssangare069@gmail.com</span>
+        <span>Houston, TX · English and French</span>
+      </div>
+    </div>
+    <div class="figs" aria-label="Highlights">
+      <div><b class="dc">1.76 kW</b><span>off-grid PV array sized to NEC 2023</span></div>
+      <div><b class="dc">$3,898</b><span>system cost, under a $4,400 budget</span></div>
+      <div><b class="ac">0.32%</b><span>phasor sum vs. source, RL circuit</span></div>
+      <div><b class="ac">78 → 35</b><span>AND gates after K-map minimization</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;gap:6px 22px;overflow-x:auto;padding:12px max(5vw,16px);font-size:15px;font-weight:500;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;flex:none}
+.nav a:hover{color:var(--ac)}
+</style>
+<nav class="nav"><div class="wrap">
+  <a href="#solar">Solar PV &amp; battery</a><a href="#ac">AC circuits</a><a href="#dc">DC &amp; op-amps</a><a href="#hex">Hex decoder</a><a href="#digital">Digital hardware</a><a href="#skills">Skills</a>
+</div></nav>
+
+<style>
+.proj{border-bottom:1px solid var(--rule)}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:baseline;margin-bottom:6px}
+.phead h2{font-size:clamp(28px,3.6vw,40px)}
+.when{color:var(--mut);font-size:15px;white-space:nowrap}
+.tag{display:inline-block;font-size:14px;color:var(--mut);margin:0 0 18px}
+.wire{display:inline-block;width:28px;height:3px;border-radius:2px;vertical-align:middle;margin-right:8px}
+.wire.dc{background:var(--dc)}.wire.ac{background:var(--ac)}
+.lead{font-size:17px;max-width:46em;margin:0 0 20px}
+.hero{border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:28px;align-items:start}
+.split h3,.sub h3{font-size:22px;margin-bottom:8px}
+ul.pts{margin:0;padding-left:20px}
+ul.pts li{margin:0 0 8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:14px;margin-top:20px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--rule);border-radius:6px;background:#fff;cursor:zoom-in}
+.gal img.fit{object-fit:contain;padding:6px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px;margin-top:12px}
+.vids figure{margin:0}
+.vids video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#000;display:block}
+figcaption{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.sub{padding-top:28px;margin-top:28px;border-top:1px dashed var(--rule)}
+.sub .split{margin-top:12px}
+.role-box{background:var(--card);border-left:3px solid var(--dc);padding:14px 18px;border-radius:0 6px 6px 0;font-size:15px}
+.role-box.ac{border-left-color:var(--ac)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0 0}
+.kv div{border-top:2px solid var(--dc);padding-top:8px}
+.kv.ac div{border-top-color:var(--ac)}
+.kv b{display:block;font:700 26px/1.1 "IBM Plex Sans Condensed",sans-serif;white-space:nowrap}
+.kv span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.phead{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band proj" id="solar"><div class="wrap">
+  <div class="phead"><h2>Off-grid solar PV and battery system for a campus greenhouse</h2><span class="when">Sep – Dec 2026</span></div>
+  <p class="tag"><span class="wire dc"></span>Power design · NEC 2023 · Python</p>
+  <p class="lead">An off-grid system that powers the 822 W blower and controls of a greenhouse heater for 6 hours a night with no sun, built from real catalogue parts and sized, wired and protected to the National Electrical Code within a fixed budget.</p>
+  <img class="hero" src="img/solar_block.jpg" alt="System block diagram: four 440 W panels in series, DC disconnect, 3.6 kW inverter/charger, LiFePO4 battery with breaker, AC distribution to the heater, grounding and bonding" loading="eager">
+  <div class="kv">
+    <div><b>4,932 Wh</b><span>daily load (822 W × 6 h)</span></div>
+    <div><b>1.76 kW</b><span>4 × 440 W bifacial, one series string</span></div>
+    <div><b>6.14 kWh</b><span>LiFePO₄ battery, 6.39 h runtime</span></div>
+    <div><b>176 V</b><span>worst-case string voltage at −10 °C, under 300 V max</span></div>
+    <div><b>1.9%</b><span>PV voltage drop (1.1% on the AC side)</span></div>
+  </div>
+  <div class="split">
+    <div>
+      <h3>What I did</h3>
+      <ul class="pts">
+        <li>Ran the sizing calculations: daily load, array size at 3.5 peak sun hours with a 1.2 margin, battery capacity at 90% depth of discharge, and inverter rating.</li>
+        <li>Checked the string against the inverter at both temperature extremes: 128 V operating and 176 V at −10 °C (NEC 690.7), inside the 90–260 V MPPT window.</li>
+        <li>Applied NEC Articles 690, 706, 310 and 250 to size conductors, the DC disconnect, the battery breaker, the branch breaker and grounding.</li>
+        <li>Built an hourly energy-balance simulation of a winter week in Python, with array, inverter and standby losses. It showed about 80% solar coverage on an average December day and 70% over a week with two cloudy days, so I recommended a utility backup input and two more panels (about 120%) within the remaining budget.</li>
+        <li>Drew the system block diagram: DC power, AC power, grounding and bonding.</li>
+      </ul>
+    </div>
+    <div class="role-box">
+      <strong>Why one string of four panels?</strong><br>
+      Putting all four 440 W panels in series keeps the current near 14 A. That allows 10 AWG wire over a 70 ft run, needs no string fuses or combiner box, and still keeps the cold-weather voltage under the inverter's 300 V limit.
+    </div>
+  </div>
+  <div class="gal">
+    <figure><img src="img/solar_sim.jpg" class="fit" alt="Hourly battery state of charge and energy flows over a simulated winter week"><figcaption>Hourly winter-week simulation: battery state of charge and energy flows.</figcaption></figure>
+    <figure><img src="img/solar_cost.jpg" class="fit" alt="Cost by category bar chart totalling $3,898.28"><figcaption>Cost by category: $3,898.28 of $4,400, installation included.</figcaption></figure>
+    <figure><img src="img/solar_greenhouse.jpg" alt="The greenhouse the system powers"><figcaption>The greenhouse whose heater the system powers.</figcaption></figure>
+    <figure><img src="img/solar_site.jpg" alt="Open ground beside the greenhouse for the array"><figcaption>Site survey: open ground for a ground-mounted array.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band proj" id="ac"><div class="wrap">
+  <div class="phead"><h2>AC circuits: phasors, reactance, power transfer and transients</h2><span class="when">Oct – Dec 2026</span></div>
+  <p class="tag"><span class="wire ac"></span>Keysight oscilloscope and DMM · NI Multisim · Python plots</p>
+  <p class="lead">Bench measurements and simulations of the behaviour that power systems are built on. In each lab I compared measurements against theory and explained every difference instead of rounding it away.</p>
+
+  <div class="split">
+    <div>
+      <h3>Series RLC: why AC voltages add as phasors</h3>
+      <ul class="pts">
+        <li>At 5 kHz, the resistor, inductor and capacitor voltages added to 2.644 V as plain numbers, 50% more than the 1.768 V source. With their phase angles, the phasor sum reproduced the source, which is Kirchhoff's voltage law for AC.</li>
+        <li>The phasor solution put the capacitor at −115.7°, within 3° of the −118.7° I measured on the oscilloscope.</li>
+        <li>The measurements gave the real parts: about 98.9 mH with 419 Ω of winding resistance, and a capacitor of about 49 nF. That showed the handout's 0.5 µF part list was a typo for 0.05 µF.</li>
+        <li>A second RLC circuit in Multisim matched calculated peaks within 0.04%.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/rlc_phasor.jpg" alt="Phasor diagram: V_R, V_L and V_C adding head to tail to the source phasor">
+  </div>
+  <div class="gal">
+    <figure><img src="img/rlc_bench.jpg" alt="RLC circuit on a breadboard with DMM readings"><figcaption>The RLC circuit on the breadboard, with the source and resistor readings.</figcaption></figure>
+    <figure><img src="img/rlc_scope.jpg" alt="Oscilloscope showing source and capacitor waveforms"><figcaption>Measuring the capacitor's phase against the source.</figcaption></figure>
+    <figure><img src="img/rlc_waves.jpg" class="fit" alt="Plot of component voltages over two periods"><figcaption>Measured component voltages over two periods.</figcaption></figure>
+    <figure><img src="img/rlc_schematic.jpg" class="fit" alt="Series RLC schematic"><figcaption>4.7 kΩ, 100 mH, 0.05 µF at 5 kHz.</figcaption></figure>
+  </div>
+
+  <div class="sub"><div class="split">
+    <div>
+      <h3>Inductive reactance from 1 to 10 kHz</h3>
+      <ul class="pts">
+        <li>Measured a 100 mH inductor in a series RL circuit at ten frequencies. Reactance rose linearly from 693 Ω to 6,154 Ω, within about 2% of 2πfL from 2 kHz up.</li>
+        <li>Fitting the data separated the inductance (97.7 mH, within tolerance) from about 349 Ω of winding resistance, which explained a 10% excess at 1 kHz.</li>
+        <li>Including that resistance, the phasor sum matched the source within 0.32%.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/xl_plot.jpg" alt="Inductive reactance versus frequency, measured points on the theoretical line">
+  </div>
+  <div class="gal">
+    <figure><img src="img/xl_voltages.jpg" class="fit" alt="Measured voltages versus frequency"><figcaption>V_R and V_L vs. frequency: the plain sum overshoots the source, the phasor sum does not.</figcaption></figure>
+    <figure><img src="img/xl_setup.jpg" alt="RL circuit on the breadboard and resistor measurement"><figcaption>The RL circuit and the measured 9.773 kΩ resistor.</figcaption></figure>
+    <figure><img src="img/xl_schematic.jpg" class="fit" alt="RL circuit schematic"><figcaption>10 kΩ and 100 mH driven from 1 to 10 kHz.</figcaption></figure>
+  </div></div>
+
+  <div class="sub"><div class="split">
+    <div>
+      <h3>Maximum power transfer and source resistance</h3>
+      <ul class="pts">
+        <li>In an earlier lab, every RMS reading came out about 5% low by the same ratio. I traced it to the signal generator's 50 Ω output resistance, and accounting for it brought every reading within 0.5% of theory.</li>
+        <li>A seven-load sweep then measured that resistance directly: 50.8–51.4 Ω (spec 50 Ω), with power peaking at about 15.4 mW when the load matched it.</li>
+        <li>On the DC supply, the output held 12.00 V down to 200 Ω (about 0.05 Ω internal). Below 120 Ω the supply switched to its 0.1 A current limit, so that power peak came from the limit, not the source resistance.</li>
+        <li>Maximum power transfer means only 50% efficiency, which is why power systems run far from matched load.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/pt_plot_ac.jpg" alt="Power versus load resistance for the AC source, peaking near 51 ohms">
+  </div>
+  <div class="gal">
+    <figure><img src="img/pt_plot_dc.jpg" class="fit" alt="Power versus load for the DC supply"><figcaption>DC supply: the peak is set by the 0.1 A current limit.</figcaption></figure>
+    <figure><img src="img/pt_schematic.jpg" class="fit" alt="Source with internal resistance driving a variable load"><figcaption>Model: source, internal r, variable load.</figcaption></figure>
+    <figure><img src="img/pt_dc_setup.jpg" alt="Keysight power supply and breadboard"><figcaption>DC supply and load on the bench.</figcaption></figure>
+    <figure><img src="img/sin_bench.jpg" alt="Oscilloscope and breadboard"><figcaption>The RMS measurement bench.</figcaption></figure>
+  </div></div>
+
+  <div class="sub"><div class="split">
+    <div>
+      <h3>Waveforms and RL/RC transients</h3>
+      <ul class="pts">
+        <li>Measured peak, peak-to-peak and true-RMS values of sine, square and triangle waves with the oscilloscope and a true-RMS DMM.</li>
+        <li>Simulated RL and RC step and natural responses in Multisim with time-delay switches. Time constants from 0.2 s to 2.4 s matched hand calculations, including a −199 V inductive kick when the inductor switched onto a new resistor.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/tr_rl.jpg" alt="RL step and natural response plot showing the negative voltage kick">
+  </div>
+  <div class="gal">
+    <figure><img src="img/tr_rc.jpg" class="fit" alt="RC step and natural response"><figcaption>RC charge (τ = 0.706 s) and discharge (τ = 2.4 s).</figcaption></figure>
+    <figure><img src="img/sin_sine.jpg" alt="Sine wave on the oscilloscope"><figcaption>Sine, 2 kHz.</figcaption></figure>
+    <figure><img src="img/sin_square.jpg" alt="Square wave on the oscilloscope"><figcaption>Square.</figcaption></figure>
+    <figure><img src="img/sin_tri.jpg" alt="Triangle wave on the oscilloscope"><figcaption>Triangle.</figcaption></figure>
+  </div></div>
+</div></section>
+
+<section class="band proj" id="dc"><div class="wrap">
+  <div class="phead"><h2>DC networks, Thevenin/Norton and op-amp amplifiers</h2><span class="when">Aug – Oct 2026</span></div>
+  <p class="tag"><span class="wire dc"></span>Keysight DMM and DC supply · NI Multisim</p>
+  <div class="split">
+    <div>
+      <h3>A 10-resistor network reduced to two equivalents</h3>
+      <ul class="pts">
+        <li>Measured V<sub>TH</sub> = 5.498 V, I<sub>N</sub> = 3.136 mA and R<sub>TH</sub> = 1.753 kΩ, all within 0.3% of hand analysis. Mesh and nodal predictions matched the bench within 0.03 V.</li>
+        <li>Short-circuit currents first read 2.1–3.9% low. I traced that to about 100 Ω of ammeter burden resistance; correcting for it brought every Norton current within 0.3%.</li>
+      </ul>
+      <h3 style="margin-top:22px">741 inverting amplifiers</h3>
+      <ul class="pts">
+        <li>Set gains of −1, −0.5 and −10 with resistor ratios on ±15 V supplies. Line fits gave −1.0007, −0.5004 and −10.026, with 41 of 44 readings within 0.41% of theory.</li>
+        <li>Mapped output saturation at about +13.5 V and −14.2 V, and compared every circuit with Multisim.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/th_schematic.jpg" alt="The 10-resistor network schematic">
+  </div>
+  <div class="gal">
+    <figure><img src="img/th_equiv.jpg" class="fit" alt="Thevenin equivalent 5.498 V, 1.753 kilo-ohm"><figcaption>Thevenin equivalent.</figcaption></figure>
+    <figure><img src="img/th_norton.jpg" class="fit" alt="Norton equivalent 3.136 mA"><figcaption>Norton equivalent.</figcaption></figure>
+    <figure><img src="img/th_meas_v.jpg" alt="DMM reading 5.498 V"><figcaption>Measuring V<sub>TH</sub>: 5.498 V.</figcaption></figure>
+    <figure><img src="img/oa_setup.jpg" alt="Op-amp circuit with supplies and DMM"><figcaption>741 amplifier on ±15 V, output read at −14.2 V saturation.</figcaption></figure>
+    <figure><img src="img/oa_schematic.jpg" class="fit" alt="Inverting amplifier schematic"><figcaption>Inverting amplifier.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band proj" id="hex"><div class="wrap">
+  <div class="phead"><h2>Binary-to-hex seven-segment decoder</h2><span class="when">Nov 2026</span></div>
+  <p class="tag"><span class="wire ac"></span>Individual project · Karnaugh maps · NI Multisim</p>
+  <p class="lead">A combinational circuit that turns a 4-bit input into the seven signals for a display showing 0–9 and A–F, designed alone from a written specification to a verified simulation.</p>
+  <img class="hero" src="img/hex_digits.jpg" alt="All sixteen hexadecimal characters on seven-segment displays">
+  <div class="split">
+    <div>
+      <ul class="pts">
+        <li>Wrote the 16-row truth table and minimized each of the seven segments with a 4-variable K-map, finding the prime and essential prime implicants.</li>
+        <li>Cut the design from 78 four-input AND terms (canonical form) to 35 AND, 7 OR and 4 NOT gates.</li>
+        <li>Checked every expression with Multisim's Logic Converter, built the circuit and verified all 16 inputs.</li>
+        <li>Estimated an equivalent 74LS-series hardware build at about $28 in parts.</li>
+      </ul>
+      <div class="kv ac"><div><b>78 → 35</b><span>AND gates</span></div><div><b>16 / 16</b><span>inputs verified</span></div><div><b>≈ $28</b><span>hardware estimate</span></div></div>
+    </div>
+    <div class="gal" style="margin-top:0">
+      <figure><img src="img/hex_kmap.jpg" class="fit" alt="K-map for segment a"><figcaption>K-map for segment a.</figcaption></figure>
+      <figure><img src="img/hex_gates.jpg" class="fit" alt="Gate circuit for segment a"><figcaption>Its minimized AND-OR circuit.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="band proj" id="digital"><div class="wrap">
+  <div class="phead"><h2>Digital hardware on 7400-series TTL</h2><span class="when">Aug – Nov 2026</span></div>
+  <p class="tag"><span class="wire ac"></span>Digital trainer · breadboard · NI Multisim</p>
+  <div class="split">
+    <div>
+      <ul class="pts">
+        <li><strong>Counter:</strong> cascaded two 74192 decade counters through their carry and borrow outputs into a 00–99 up/down counter on two seven-segment displays.</li>
+        <li><strong>Shift register:</strong> joined two 74LS194s into an 8-bit ring that rotated a pattern in both directions with no bits lost, switching modes with only two control bits.</li>
+        <li><strong>Adder:</strong> wired a 3-bit ripple-carry adder from XOR, AND and NAND gates; 111 + 111 = 1110 lit the carry LED.</li>
+        <li><strong>Keypad to display:</strong> a 74LS147 priority encoder and 74LS47 decoder/driver showed all 10 digits.</li>
+        <li><strong>Logic minimization:</strong> cut a 5-variable function from about 14 gates to 9 with K-maps and built AND-OR and NAND-only versions.</li>
+      </ul>
+    </div>
+    <img class="hero" src="img/cnt_trainer.jpg" alt="Two-digit counter running on the digital trainer">
+  </div>
+  <h3 style="font-size:22px;margin:30px 0 4px">Running on the bench</h3>
+  <div class="vids">
+    <figure><video src="vid/counter.mp4" poster="vid/counter.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>The 00–99 counter counting on the trainer's clock.</figcaption></figure>
+    <figure><video src="vid/ring_a.mp4" poster="vid/ring_a.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>The 8-bit ring shifting one way…</figcaption></figure>
+    <figure><video src="vid/ring_b.mp4" poster="vid/ring_b.jpg" controls muted loop playsinline preload="metadata"></video><figcaption>…and the other way, after changing only the two mode bits.</figcaption></figure>
+  </div>
+  <div class="gal">
+    <figure><img src="img/cnt_strip.jpg" class="fit" alt="Counter display frames rolling over"><figcaption>Display frames as the count rolls over from 29 to 30.</figcaption></figure>
+    <figure><img src="img/cnt_timing.jpg" class="fit" alt="Timing diagram of the cascaded counters"><figcaption>Timing: the 1s carry clocks the 10s counter.</figcaption></figure>
+    <figure><img src="img/sr_leds.jpg" alt="LEDs showing the pattern rotating"><figcaption>The 8-bit ring rotating, frame by frame.</figcaption></figure>
+    <figure><img src="img/add_trainer.jpg" alt="3-bit adder on the trainer"><figcaption>The 3-bit adder showing a sum.</figcaption></figure>
+    <figure><img src="img/add_block.jpg" class="fit" alt="Adder block diagram"><figcaption>Half adder plus two full adders, carry rippling left.</figcaption></figure>
+    <figure><img src="img/kp_keys.jpg" alt="Display for each keypad key"><figcaption>Every key from 0 to 9 on the display.</figcaption></figure>
+    <figure><img src="img/ks_kmaps.jpg" class="fit" alt="Five-variable K-maps"><figcaption>5-variable K-map minimization.</figcaption></figure>
+    <figure><img src="img/ks_nand.jpg" class="fit" alt="NAND-only circuit"><figcaption>The NAND-only version.</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.skills .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px 36px}
+.skills h2{font-size:clamp(28px,3.6vw,40px);grid-column:1/-1}
+.skills h3{font-size:19px;margin-bottom:6px}
+.skills p{margin:0;color:var(--mut);font-size:15px}
+footer{background:var(--band);color:#c9d1d8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{color:#9cc4f2}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{max-width:96vw;max-height:88vh;background:#fff;border-radius:4px}
+dialog p{color:#eee;font-size:14px;margin:8px 4px 0}
+dialog button{position:fixed;top:12px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div><h3>Power and energy</h3><p>PV system sizing, battery storage, MPPT, NEC 690/706/250, conductor sizing, voltage drop</p></div>
+  <div><h3>Circuit analysis</h3><p>Mesh and nodal, Thevenin/Norton, phasors, reactance, RL/RC transients, AC power, op-amps</p></div>
+  <div><h3>Digital design</h3><p>K-maps, NAND-only logic, counters, shift registers, adders, encoders and decoders, 7400-series TTL</p></div>
+  <div><h3>Lab and software</h3><p>Keysight oscilloscope and DMM, function generators, DC supplies, NI Multisim, MATLAB, Simulink, Python, AutoCAD, Excel</p></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>Sekou Sangare · Electrical engineering student, Houston City College</span>
+  <a href="https://www.linkedin.com/in/sekou-sangare-ee">LinkedIn</a>
+  <span>ssangare069@gmail.com</span>
+</div></footer>
+
+<dialog id="lb"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cap = document.getElementById('lbc');
+  document.addEventListener('click', e => {
+    const t = e.target;
+    if (t.tagName === 'IMG' && (t.classList.contains('hero') || t.closest('.gal'))) {
+      im.src = t.src; im.alt = t.alt;
+      const fc = t.closest('figure')?.querySelector('figcaption');
+      cap.textContent = fc ? fc.textContent : t.alt;
+      try { lb.showModal(); } catch (_) {}
+    }
+  });
+  document.getElementById('lbx').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+}
+</script>
+</body>
+</html>
