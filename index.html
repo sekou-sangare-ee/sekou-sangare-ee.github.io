@@ -51,7 +51,7 @@ img{max-width:100%;display:block}
 .lang{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;padding:2px}
 .lang button{border:0;background:none;color:var(--mut);font:700 12px "JetBrains Mono",monospace;padding:5px 10px;border-radius:999px;cursor:pointer}
 .lang button.on{background:var(--ac);color:#04121c}
-@media(max-width:1200px){.bar nav{display:none}.lang{margin-left:auto}}
+@media(max-width:1060px){.bar nav{display:none}.lang{margin-left:auto}}
 @media(max-width:480px){.bar .wrap{gap:10px}.logo{font-size:15px;gap:8px}.bar .btn{padding:8px 12px}.lang button{padding:5px 8px}}
 
 /* hero */
@@ -124,7 +124,7 @@ h2.big{font-size:clamp(34px,5vw,58px);margin-bottom:18px}
 @media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
 
 /* breaker panel */
-.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px;margin-top:30px}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(196px,100%),1fr));gap:14px;margin-top:30px}
 .brk{position:relative;display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 20px;transition:.25s;overflow:hidden}
 .brk::after{content:"";position:absolute;inset:0;border-radius:14px;opacity:0;transition:.25s;box-shadow:inset 0 0 0 1px var(--c),0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
 .brk:hover{transform:translateY(-4px)}
@@ -215,7 +215,7 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
 <header class="bar"><div class="wrap">
   <a class="logo" href="#top"><i>SS</i>Sekou Sangare</a>
   <nav id="nav">
-    <a href="#about" data-fr="À propos">About</a><a href="#solar" data-fr="Solaire">Solar PV</a><a href="#ac" data-fr="CA">AC circuits</a><a href="#dc" data-fr="CC">DC &amp; op-amps</a><a href="#hex" data-fr="Hexa">Hex decoder</a><a href="#digital" data-fr="Numérique">Digital</a><a href="#sim" data-fr="Simulation">Simulation</a><a href="#experience" data-fr="Expérience">Experience</a><a href="#skills" data-fr="Compétences">Skills</a>
+    <a href="#about" data-fr="À propos">About</a><a href="#solar" data-fr="Solaire">Solar PV</a><a href="#ac" data-fr="CA">AC circuits</a><a href="#dc" data-fr="CC">DC &amp; op-amps</a><a href="#hex" data-fr="Hexa">Hex decoder</a><a href="#digital" data-fr="Numérique">Digital</a><a href="#experience" data-fr="Expérience">Experience</a><a href="#skills" data-fr="Compétences">Skills</a>
   </nav>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" class="on">EN</button><button type="button" data-l="fr">FR</button></div>
   <a class="btn" href="Fall2026Sekou_Sangare_Resume.pdf" download="" data-fr="↓ CV">↓ Résumé</a>
@@ -335,14 +335,13 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
 
 <section id="projects" style="padding-top:0"><div class="wrap">
   <div class="sh reveal"><span class="no" data-fr="PROJETS · TABLEAU DES CIRCUITS">PROJECTS · PANEL SCHEDULE</span><span class="ln"></span></div>
-  <h2 class="big reveal" data-fr="Six projets. Mesurés et modélisés.">Six projects. Measured and modeled.</h2>
+  <h2 class="big reveal" data-fr="Cinq circuits. Tous mesurés.">Five circuits. All measured.</h2>
   <div class="panel">
     <a class="brk dc-c reveal" href="#solar"><div class="top"><span class="ck">CKT 01</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Solaire PV &amp;amp; batterie hors réseau">Off-grid solar PV &amp; battery</h3><div class="m" data-fr="1,76 kW&lt;small&gt;dimensionné selon le NEC 2023, sous budget&lt;/small&gt;">1.76 kW<small>sized to NEC 2023, under budget</small></div></a>
     <a class="brk ac-c reveal" href="#ac"><div class="top"><span class="ck">CKT 02</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Circuits CA &amp;amp; transfert de puissance">AC circuits &amp; power transfer</h3><div class="m" data-fr="0,32 %&lt;small&gt;somme des phaseurs vs source&lt;/small&gt;">0.32%<small>phasor sum vs. source</small></div></a>
     <a class="brk dc-c reveal" href="#dc"><div class="top"><span class="ck">CKT 03</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Thévenin/Norton &amp;amp; ampli-op">Thevenin/Norton &amp; op-amps</h3><div class="m" data-fr="&amp;lt; 0,3 %&lt;small&gt;banc vs calcul à la main&lt;/small&gt;">&lt; 0.3%<small>bench vs. hand analysis</small></div></a>
     <a class="brk ac-c reveal" href="#hex"><div class="top"><span class="ck">CKT 04</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Décodeur hexadécimal 7 segments">Hex seven-segment decoder</h3><div class="m" data-fr="78 → 35&lt;small&gt;portes ET après tableaux de Karnaugh&lt;/small&gt;">78 → 35<small>AND gates after K-maps</small></div></a>
     <a class="brk ac-c reveal" href="#digital"><div class="top"><span class="ck">CKT 05</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Électronique numérique TTL">Digital hardware on TTL</h3><div class="m" data-fr="00–99&lt;small&gt;compteur, registre à décalage, additionneur&lt;/small&gt;">00–99<small>counter, shift register, adder</small></div></a>
-    <a class="brk dc-c reveal" href="#sim"><div class="top"><span class="ck">CKT 06</span><span class="led"></span><span class="sw"></span></div><h3 data-fr="Simulation PV hivernale (Python)">Winter PV simulation (Python)</h3><div class="m" data-fr="52 → 65 %&lt;small&gt;part solaire, 4 → 6 panneaux&lt;/small&gt;">52 → 65%<small>solar share, 4 → 6 panels</small></div></a>
   </div>
 </div></section>
 
@@ -380,6 +379,36 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
     <figure><img src="solar_cost.jpg" class="fit" alt="Cost by category bar chart totalling $3,898.28" loading="lazy"><figcaption data-fr="Coût par catégorie : 3 898,28 $ sur 4 400 $, installation comprise.">Cost by category: $3,898.28 of $4,400, installation included.</figcaption></figure>
     <figure><img src="solar_greenhouse.jpg" alt="The greenhouse the system powers" loading="lazy"><figcaption data-fr="La serre dont le système alimente le chauffage.">The greenhouse whose heater the system powers.</figcaption></figure>
     <figure><img src="solar_site.jpg" alt="Open ground beside the greenhouse for the array" loading="lazy"><figcaption data-fr="Visite du site : terrain dégagé pour un champ au sol.">Site survey: open ground for a ground-mounted array.</figcaption></figure>
+  </div>
+
+  <div class="subp" id="sim">
+  <div class="phead reveal"><h3 style="font-size:28px" data-fr="Suite : simulation d'une semaine d'hiver en Python">Follow-up: winter-week simulation in Python</h3><span class="when" data-fr="DÉC. 2026">DEC 2026</span></div>
+  <div class="chips reveal"><span>Python</span><span>NumPy</span><span>Matplotlib</span><span data-fr="Projet individuel">Individual project</span></div>
+  <p class="lead reveal" data-fr="Un modèle Python qui parcourt les 168 heures d'une semaine d'hiver pour savoir quelle part d'une charge de chauffage de 822 W, 12 h par nuit, un petit système solaire hors réseau peut vraiment couvrir, et ce qu'apportent une batterie plus grande ou plus de panneaux.">A Python model that steps through all 168 hours of a winter week to find how much of a 12 h/night, 822 W heater load a small off-grid solar system can really cover, and what a bigger battery or more panels buys.</p>
+  <img class="frame reveal" src="https://raw.githubusercontent.com/sekou-sangare-ee/offgrid-pv-winter-sim/main/sim_week.png" alt="Hourly battery state of charge, PV energy and utility backup over a simulated winter week" loading="lazy">
+  <div class="kv reveal">
+    <div><b>168 h</b><span data-fr="simulées heure par heure">simulated hour by hour</span></div>
+    <div><b data-fr="52 %">52%</b><span data-fr="part solaire, 4 panneaux + batterie 14,3 kWh">solar share, 4 panels + 14.3 kWh battery</span></div>
+    <div><b data-fr="65 %">65%</b><span data-fr="part solaire avec 6 panneaux">solar share with 6 panels</span></div>
+    <div><b data-fr="−18 %">−18%</b><span data-fr="appoint réseau, batterie 14,3 vs 6,1 kWh">utility backup, 14.3 vs. 6.1 kWh battery</span></div>
+    <div><b data-fr="−27 %">−27%</b><span data-fr="d'appoint en moins avec deux panneaux de plus">more backup cut by two extra panels</span></div>
+  </div>
+  <div class="split">
+    <div class="reveal">
+      <h3 data-fr="Ce que fait le modèle">What the model does</h3>
+      <ul class="pts">
+        <li data-fr="Calcule la production PV de chaque heure à partir des heures d'ensoleillement crête du jour, d'un facteur de pertes de 0,80 et d'un profil journalier en demi-sinus.">Computes PV energy each hour from the day's peak sun hours, a 0.80 derate and a half-sine daily profile.</li>
+        <li data-fr="Modélise la charge : 822 W via un onduleur à 95 % de rendement pendant 12 h par nuit, plus 40 W de consommation à vide.">Models the load as 822 W through a 95%-efficient inverter for 12 hours a night, plus 40 W of idle draw.</li>
+        <li data-fr="Maintient la batterie LiFePO₄ entre 10 % et 90 % de charge et compte chaque manque comme appoint du réseau.">Keeps the LiFePO₄ battery between 10% and 90% state of charge and counts every shortfall as utility backup.</li>
+        <li data-fr="Compare trois configurations et trace heure par heure l'état de charge, la production PV et l'appoint avec Matplotlib.">Compares three configurations and plots state of charge, PV and backup hour by hour with Matplotlib.</li>
+      </ul>
+    </div>
+    <div class="note reveal">
+      <strong data-fr="Ce qu'il a montré">What it showed</strong>
+      <span data-fr="Aucune configuration ne fait tourner le chauffage au solaire seul en hiver : deux jours nuageux vident la batterie jusqu'à son seuil. Une batterie plus grande et deux panneaux de plus font passer l'appoint du réseau de 46,3 à 27,7 kWh par semaine.">No configuration runs the heater on solar alone in winter: two cloudy days drain the battery to its floor. A larger battery and two more panels cut the utility backup from 46.3 to 27.7 kWh a week.</span>
+      <p style="margin:14px 0 0"><a class="btn" href="https://github.com/sekou-sangare-ee/offgrid-pv-winter-sim" target="_blank" rel="noopener" data-fr="Voir le code sur GitHub →">View the code on GitHub →</a></p>
+    </div>
+  </div>
   </div>
 </div></section>
 
@@ -550,37 +579,6 @@ dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-r
     <figure><img src="kp_keys.jpg" alt="Display for each keypad key" loading="lazy"><figcaption data-fr="Chaque touche de 0 à 9 sur l'afficheur.">Every key from 0 to 9 on the display.</figcaption></figure>
     <figure><img src="ks_kmaps.jpg" class="fit" alt="Five-variable K-maps" loading="lazy"><figcaption data-fr="Simplification par tableaux de Karnaugh à 5 variables.">5-variable K-map minimization.</figcaption></figure>
     <figure><img src="ks_nand.jpg" class="fit" alt="NAND-only circuit" loading="lazy"><figcaption data-fr="La version tout NON-ET.">The NAND-only version.</figcaption></figure>
-  </div>
-</div></section>
-
-<section class="proj dc-c" id="sim"><div class="wrap">
-  <div class="sh reveal"><span class="no">CKT 06</span><span class="ln"></span></div>
-  <div class="phead reveal"><h2 data-fr="Simulation d'une semaine d'hiver d'un système PV + batterie hors réseau">Off-grid PV + battery winter-week simulation</h2><span class="when" data-fr="DÉC. 2026">DEC 2026</span></div>
-  <div class="chips reveal"><span>Python</span><span>NumPy</span><span>Matplotlib</span><span data-fr="Projet individuel">Individual project</span></div>
-  <p class="lead reveal" data-fr="Un modèle Python qui parcourt les 168 heures d'une semaine d'hiver pour savoir quelle part d'une charge de chauffage de 822 W, 12 h par nuit, un petit système solaire hors réseau peut vraiment couvrir, et ce qu'apportent une batterie plus grande ou plus de panneaux.">A Python model that steps through all 168 hours of a winter week to find how much of a 12 h/night, 822 W heater load a small off-grid solar system can really cover, and what a bigger battery or more panels buys.</p>
-  <img class="frame reveal" src="https://raw.githubusercontent.com/sekou-sangare-ee/offgrid-pv-winter-sim/main/sim_week.png" alt="Hourly battery state of charge, PV energy and utility backup over a simulated winter week" loading="lazy">
-  <div class="kv reveal">
-    <div><b>168 h</b><span data-fr="simulées heure par heure">simulated hour by hour</span></div>
-    <div><b data-fr="52 %">52%</b><span data-fr="part solaire, 4 panneaux + batterie 14,3 kWh">solar share, 4 panels + 14.3 kWh battery</span></div>
-    <div><b data-fr="65 %">65%</b><span data-fr="part solaire avec 6 panneaux">solar share with 6 panels</span></div>
-    <div><b data-fr="−18 %">−18%</b><span data-fr="appoint réseau, batterie 14,3 vs 6,1 kWh">utility backup, 14.3 vs. 6.1 kWh battery</span></div>
-    <div><b data-fr="−27 %">−27%</b><span data-fr="d'appoint en moins avec deux panneaux de plus">more backup cut by two extra panels</span></div>
-  </div>
-  <div class="split">
-    <div class="reveal">
-      <h3 data-fr="Ce que fait le modèle">What the model does</h3>
-      <ul class="pts">
-        <li data-fr="Calcule la production PV de chaque heure à partir des heures d'ensoleillement crête du jour, d'un facteur de pertes de 0,80 et d'un profil journalier en demi-sinus.">Computes PV energy each hour from the day's peak sun hours, a 0.80 derate and a half-sine daily profile.</li>
-        <li data-fr="Modélise la charge : 822 W via un onduleur à 95 % de rendement pendant 12 h par nuit, plus 40 W de consommation à vide.">Models the load as 822 W through a 95%-efficient inverter for 12 hours a night, plus 40 W of idle draw.</li>
-        <li data-fr="Maintient la batterie LiFePO₄ entre 10 % et 90 % de charge et compte chaque manque comme appoint du réseau.">Keeps the LiFePO₄ battery between 10% and 90% state of charge and counts every shortfall as utility backup.</li>
-        <li data-fr="Compare trois configurations et trace heure par heure l'état de charge, la production PV et l'appoint avec Matplotlib.">Compares three configurations and plots state of charge, PV and backup hour by hour with Matplotlib.</li>
-      </ul>
-    </div>
-    <div class="note reveal">
-      <strong data-fr="Ce qu'il a montré">What it showed</strong>
-      <span data-fr="Aucune configuration ne fait tourner le chauffage au solaire seul en hiver : deux jours nuageux vident la batterie jusqu'à son seuil. Une batterie plus grande et deux panneaux de plus font passer l'appoint du réseau de 46,3 à 27,7 kWh par semaine.">No configuration runs the heater on solar alone in winter: two cloudy days drain the battery to its floor. A larger battery and two more panels cut the utility backup from 46.3 to 27.7 kWh a week.</span>
-      <p style="margin:14px 0 0"><a class="btn" href="https://github.com/sekou-sangare-ee/offgrid-pv-winter-sim" target="_blank" rel="noopener" data-fr="Voir le code sur GitHub →">View the code on GitHub →</a></p>
-    </div>
   </div>
 </div></section>
 
